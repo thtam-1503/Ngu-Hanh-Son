@@ -1,0 +1,869 @@
+<!DOCTYPE html>
+
+<html class="light" lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Tin tức &amp; Sự kiện - Ngũ Hành Sơn</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Public+Sans:ital,wght@0,100..900;1,100..900&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#137fec",
+              "background-light": "#f6f7f8",
+              "background-dark": "#101922",
+            },
+            fontFamily: {
+              display: ["Public Sans", "sans-serif"],
+            },
+            borderRadius: {
+              DEFAULT: "0.25rem",
+              lg: "0.5rem",
+              xl: "0.75rem",
+              full: "9999px",
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      /* Custom scrollbar hiding for clean UI */
+      .hide-scrollbar::-webkit-scrollbar {
+        display: none;
+      }
+      .hide-scrollbar {
+        -ms-overflow-style: none;
+        scrollbar-width: none;
+      }
+    </style>
+  </head>
+  <body
+    class="bg-background-light dark:bg-background-dark font-display text-[#111418] dark:text-white transition-colors duration-200"
+  >
+    <div
+      class="relative flex h-auto min-h-screen w-full flex-col overflow-x-hidden"
+    >
+      <!-- Header / TopNavBar -->
+      <header
+        class="sticky top-0 z-50 flex items-center justify-between whitespace-nowrap border-b border-solid border-b-[#e5e7eb] dark:border-b-[#2a3441] bg-white dark:bg-[#1a2634] px-4 md:px-10 py-3 shadow-sm"
+      >
+        <div class="flex items-center gap-4 md:gap-8">
+          <div class="flex items-center gap-3 text-[#111418] dark:text-white">
+            <div class="size-10 flex items-center justify-center text-primary">
+              <span class="material-symbols-outlined text-4xl"
+                >account_balance</span
+              >
+            </div>
+            <div class="hidden md:block">
+              <h2 class="text-lg font-bold leading-tight tracking-[-0.015em]">
+                UBND Phường Ngũ Hành Sơn
+              </h2>
+              <p class="text-xs text-gray-500 font-medium">
+                Cổng thông tin điện tử
+              </p>
+            </div>
+          </div>
+          <!-- Desktop Menu -->
+          <nav class="hidden lg:flex items-center gap-6 ml-4">
+            <a
+              class="text-[#111418] dark:text-gray-200 text-sm font-medium hover:text-primary transition-colors"
+              href="/Home_NHS/code.html"
+              >Trang chủ</a
+            >
+            <a
+              class="text-[#111418] dark:text-gray-200 text-sm font-medium hover:text-primary transition-colors"
+              href="/du_lich_NHS/code.html"
+              >Du lịch</a
+            >
+            <a
+              class="text-[#111418] dark:text-gray-200 text-sm font-medium hover:text-primary transition-colors"
+              href="/VH_NHS/code.html"
+              >Văn hóa</a
+            >
+            <a
+              class="text-primary text-sm font-bold leading-normal"
+              href="/tinTuc_suKien_NHS/code.html"
+              >Tin tức &amp; Sự kiện</a
+            >
+            <a
+              class="text-[#111418] dark:text-gray-200 text-sm font-medium hover:text-primary transition-colors"
+              href="/lienHe_NHS/code.html"
+              >Liên hệ</a
+            >
+          </nav>
+        </div>
+        <div class="flex items-center gap-4">
+          <label class="hidden md:flex flex-col min-w-40 !h-10 max-w-64">
+            <div
+              class="flex w-full flex-1 items-stretch rounded-lg h-full bg-[#f0f2f4] dark:bg-[#2a3441]"
+            >
+              <div
+                class="text-[#617589] flex border-none items-center justify-center pl-4 rounded-l-lg border-r-0"
+              >
+                <span class="material-symbols-outlined text-[20px]"
+                  >search</span
+                >
+              </div>
+              <input
+                class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-[#111418] dark:text-white focus:outline-0 focus:ring-0 border-none bg-transparent focus:border-none h-full placeholder:text-[#617589] px-3 rounded-l-none border-l-0 pl-2 text-sm font-normal leading-normal"
+                placeholder="Tìm kiếm tin tức..."
+                value=""
+              />
+            </div>
+          </label>
+          <button
+            class="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary hover:bg-blue-600 transition-colors text-white text-sm font-bold leading-normal tracking-[0.015em] shadow-md"
+          >
+            <span class="truncate">Đăng nhập</span>
+          </button>
+          <button
+            class="lg:hidden flex items-center justify-center text-[#111418] dark:text-white"
+          >
+            <span class="material-symbols-outlined">menu</span>
+          </button>
+        </div>
+      </header>
+      <main
+        class="flex-1 flex flex-col items-center py-6 px-4 md:px-10 lg:px-40"
+      >
+        <div class="w-full max-w-[1200px] flex flex-col gap-6">
+          <!-- Page Heading -->
+          <div
+            class="flex flex-col md:flex-row justify-between gap-4 items-start md:items-end border-b border-dashed border-gray-200 dark:border-gray-700 pb-6"
+          >
+            <div class="flex flex-col gap-2">
+              <div
+                class="flex items-center gap-2 text-primary font-bold text-sm uppercase tracking-wider"
+              >
+                <span class="material-symbols-outlined text-sm">newspaper</span>
+                <span>Tin tức mới nhất</span>
+              </div>
+              <h1
+                class="text-[#111418] dark:text-white text-3xl md:text-5xl font-black leading-tight tracking-[-0.033em]"
+              >
+                Tin tức &amp; Sự kiện
+              </h1>
+              <p
+                class="text-[#617589] dark:text-gray-400 text-lg font-normal leading-normal max-w-2xl"
+              >
+                Cập nhật thông tin văn hóa, lễ hội truyền thống, phát triển du
+                lịch và các hoạt động cộng đồng nổi bật tại danh thắng Ngũ Hành
+                Sơn.
+              </p>
+            </div>
+            <div class="flex gap-2">
+              <span class="material-symbols-outlined text-gray-400"
+                >calendar_month</span
+              >
+              <span
+                class="text-sm font-medium text-gray-500 dark:text-gray-400"
+                id="current-date"
+                >Thứ Ba, 21 Tháng 5, 2024</span
+              >
+            </div>
+          </div>
+          <!-- Featured / Hero Carousel Section -->
+          <section class="w-full">
+            <div class="flex justify-between items-center mb-4">
+              <h3
+                class="text-xl font-bold text-[#111418] dark:text-white flex items-center gap-2"
+              >
+                <span class="material-symbols-outlined text-primary fill-1"
+                  >verified</span
+                >
+                Nổi bật
+              </h3>
+              <div class="flex gap-2">
+                <button
+                  class="size-8 rounded-full bg-white dark:bg-[#1a2634] shadow-sm flex items-center justify-center hover:bg-gray-50 dark:hover:bg-gray-700 transition-colors border border-gray-100 dark:border-gray-700"
+                >
+                  <span class="material-symbols-outlined text-sm"
+                    >arrow_back</span
+                  >
+                </button>
+                <button
+                  class="size-8 rounded-full bg-white dark:bg-[#1a2634] shadow-sm flex items-center justify-center hover:bg-gray-50 dark:hover:bg-gray-700 transition-colors border border-gray-100 dark:border-gray-700"
+                >
+                  <span class="material-symbols-outlined text-sm"
+                    >arrow_forward</span
+                  >
+                </button>
+              </div>
+            </div>
+            <div class="flex overflow-x-auto hide-scrollbar snap-x gap-4 pb-4">
+              <!-- Card 1 -->
+              <div
+                class="snap-center shrink-0 w-[85vw] md:w-[450px] flex flex-col rounded-xl bg-white dark:bg-[#1a2634] shadow-sm border border-gray-100 dark:border-gray-800 overflow-hidden group hover:shadow-md transition-shadow"
+              >
+                <div class="relative h-56 w-full overflow-hidden">
+                  <div
+                    class="absolute inset-0 bg-cover bg-center transition-transform duration-500 group-hover:scale-105"
+                    data-alt="Lễ hội Quán Thế Âm"
+                    style="
+                      background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuD7Ytef4MpeLZBKi9xlTt8yDLdFIubmT6sg1JB2IYuWlzI1hZuLGKLtdgfKh3EiPn2PctGq4zdf0Jrom85-ze3M6tcsezz6zUNkh7-t7qmPxdXTow7FwxWsOWLvnst6Biw2DErKDROi-E5ql8ksJomdIQeZPiEnB05wN2SNDQG3jLwA7sqWKwJt8BTg9tATY2QvM0fL5aTFVHnvw7h92dB38SUyeDVDBtEqFfOLuGY4xXp_g1s7eu1gcQaYOBoRGfXsmFh6ysPku6g');
+                    "
+                  ></div>
+                  <div
+                    class="absolute top-3 left-3 bg-primary text-white text-xs font-bold px-2 py-1 rounded shadow-sm"
+                  >
+                    Văn hóa
+                  </div>
+                </div>
+                <div class="p-5 flex flex-col flex-1 gap-3">
+                  <div
+                    class="flex items-center gap-2 text-xs text-gray-500 dark:text-gray-400"
+                  >
+                    <span class="material-symbols-outlined text-[14px]"
+                      >event</span
+                    >
+                    <span>20/05/2024</span>
+                  </div>
+                  <h3
+                    class="text-xl font-bold text-[#111418] dark:text-white leading-snug group-hover:text-primary transition-colors"
+                  >
+                    Khai mạc Lễ hội Quán Thế Âm - Ngũ Hành Sơn 2024
+                  </h3>
+                  <p
+                    class="text-[#617589] dark:text-gray-400 text-sm line-clamp-2"
+                  >
+                    Sự kiện văn hóa tâm linh đặc sắc thu hút hàng vạn du khách
+                    thập phương về chiêm bái và tham dự các hoạt động lễ hội
+                    truyền thống.
+                  </p>
+                </div>
+              </div>
+              <!-- Card 2 -->
+              <div
+                class="snap-center shrink-0 w-[85vw] md:w-[450px] flex flex-col rounded-xl bg-white dark:bg-[#1a2634] shadow-sm border border-gray-100 dark:border-gray-800 overflow-hidden group hover:shadow-md transition-shadow"
+              >
+                <div class="relative h-56 w-full overflow-hidden">
+                  <div
+                    class="absolute inset-0 bg-cover bg-center transition-transform duration-500 group-hover:scale-105"
+                    data-alt="Phát triển du lịch"
+                    style="
+                      background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDR5R_JCB6a2VmjBkCa85-GY3wigWYqMw5-S8rLSi-EL73RRj9yQOy4k2D2wF3hJ7N4XV_Q-KBsiCNVUNRfUwzNsWNHQdsrMW1_Iw7SWzO_woCF6cOFR4m9HmT0VmWH1NARJS_9mvS-2BwA1PFNQRZa4dTx7C6Hvkx-dslFEsVq48pt0mUPxXz28p5CvP-0X0JZ4h8hHVSYRFLD12BtDSdZ-WYG94vetMUkd9L2U5D1KAKJ4KjatDKw6nYGKN12tNh_C1M1tTCLcq0');
+                    "
+                  ></div>
+                  <div
+                    class="absolute top-3 left-3 bg-green-600 text-white text-xs font-bold px-2 py-1 rounded shadow-sm"
+                  >
+                    Du lịch
+                  </div>
+                </div>
+                <div class="p-5 flex flex-col flex-1 gap-3">
+                  <div
+                    class="flex items-center gap-2 text-xs text-gray-500 dark:text-gray-400"
+                  >
+                    <span class="material-symbols-outlined text-[14px]"
+                      >event</span
+                    >
+                    <span>19/05/2024</span>
+                  </div>
+                  <h3
+                    class="text-xl font-bold text-[#111418] dark:text-white leading-snug group-hover:text-primary transition-colors"
+                  >
+                    Chiến lược phát triển du lịch bền vững tại danh thắng
+                  </h3>
+                  <p
+                    class="text-[#617589] dark:text-gray-400 text-sm line-clamp-2"
+                  >
+                    UBND Phường công bố kế hoạch bảo tồn di sản kết hợp với phát
+                    triển các loại hình du lịch trải nghiệm mới.
+                  </p>
+                </div>
+              </div>
+              <!-- Card 3 -->
+              <div
+                class="snap-center shrink-0 w-[85vw] md:w-[450px] flex flex-col rounded-xl bg-white dark:bg-[#1a2634] shadow-sm border border-gray-100 dark:border-gray-800 overflow-hidden group hover:shadow-md transition-shadow"
+              >
+                <div class="relative h-56 w-full overflow-hidden">
+                  <div
+                    class="absolute inset-0 bg-cover bg-center transition-transform duration-500 group-hover:scale-105"
+                    data-alt="Hội nghị đầu tư"
+                    style="
+                      background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCESo709B9u0pS3yo7jGApMpo-SW3mMUPdG3rOPMHH5jywoqVEmCywRbo1lg45CQ4o8aremuntRxJiDJAdP14h8eCrglziVOfyTu1EFnCmKCVICkcjFREll9YA8yi-awd9d12qw7m28WpvJBw4cvPb5GqJQvG8LpfBu_DWQN3mzyCsDs3f1jOF4qIJizhvpJi6547VAcdpGzPVCf-U_XcvDiCTHYWec3mY1JxM-C-C4CkIk8dIx2tjRHYqubLmKNY3yfpQqsZcuI5Q');
+                    "
+                  ></div>
+                  <div
+                    class="absolute top-3 left-3 bg-yellow-600 text-white text-xs font-bold px-2 py-1 rounded shadow-sm"
+                  >
+                    Kinh tế
+                  </div>
+                </div>
+                <div class="p-5 flex flex-col flex-1 gap-3">
+                  <div
+                    class="flex items-center gap-2 text-xs text-gray-500 dark:text-gray-400"
+                  >
+                    <span class="material-symbols-outlined text-[14px]"
+                      >event</span
+                    >
+                    <span>18/05/2024</span>
+                  </div>
+                  <h3
+                    class="text-xl font-bold text-[#111418] dark:text-white leading-snug group-hover:text-primary transition-colors"
+                  >
+                    Hội nghị xúc tiến thương mại làng đá mỹ nghệ
+                  </h3>
+                  <p
+                    class="text-[#617589] dark:text-gray-400 text-sm line-clamp-2"
+                  >
+                    Cơ hội kết nối giao thương cho các doanh nghiệp điêu khắc đá
+                    mỹ nghệ Non Nước vươn tầm quốc tế.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </section>
+          <!-- Filter Chips -->
+          <div
+            class="sticky top-[73px] z-40 bg-background-light/95 dark:bg-background-dark/95 backdrop-blur-sm py-2 -mx-4 px-4 md:px-0 md:mx-0 border-b border-gray-200 dark:border-gray-800 md:border-none"
+          >
+            <div class="flex gap-3 overflow-x-auto hide-scrollbar pb-1">
+              <button
+                class="flex h-9 shrink-0 items-center justify-center gap-x-2 rounded-full bg-[#111418] text-white px-5 shadow-sm transition-transform active:scale-95"
+              >
+                <p class="text-sm font-medium leading-normal">Tất cả</p>
+              </button>
+              <button
+                class="flex h-9 shrink-0 items-center justify-center gap-x-2 rounded-full bg-white dark:bg-[#1a2634] border border-gray-200 dark:border-gray-700 hover:border-primary hover:text-primary px-5 transition-all active:scale-95"
+              >
+                <p
+                  class="text-[#111418] dark:text-gray-200 text-sm font-medium leading-normal"
+                >
+                  Du lịch
+                </p>
+              </button>
+              <button
+                class="flex h-9 shrink-0 items-center justify-center gap-x-2 rounded-full bg-white dark:bg-[#1a2634] border border-gray-200 dark:border-gray-700 hover:border-primary hover:text-primary px-5 transition-all active:scale-95"
+              >
+                <p
+                  class="text-[#111418] dark:text-gray-200 text-sm font-medium leading-normal"
+                >
+                  Văn hóa
+                </p>
+              </button>
+              <button
+                class="flex h-9 shrink-0 items-center justify-center gap-x-2 rounded-full bg-white dark:bg-[#1a2634] border border-gray-200 dark:border-gray-700 hover:border-primary hover:text-primary px-5 transition-all active:scale-95"
+              >
+                <p
+                  class="text-[#111418] dark:text-gray-200 text-sm font-medium leading-normal"
+                >
+                  Sự kiện
+                </p>
+              </button>
+              <button
+                class="flex h-9 shrink-0 items-center justify-center gap-x-2 rounded-full bg-white dark:bg-[#1a2634] border border-gray-200 dark:border-gray-700 hover:border-primary hover:text-primary px-5 transition-all active:scale-95"
+              >
+                <p
+                  class="text-[#111418] dark:text-gray-200 text-sm font-medium leading-normal"
+                >
+                  Kinh tế
+                </p>
+              </button>
+              <button
+                class="flex h-9 shrink-0 items-center justify-center gap-x-2 rounded-full bg-white dark:bg-[#1a2634] border border-gray-200 dark:border-gray-700 hover:border-primary hover:text-primary px-5 transition-all active:scale-95"
+              >
+                <p
+                  class="text-[#111418] dark:text-gray-200 text-sm font-medium leading-normal"
+                >
+                  Cộng đồng
+                </p>
+              </button>
+            </div>
+          </div>
+          <!-- Main Content Layout -->
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 mt-2">
+            <!-- Left Column: Blog Grid (8 cols) -->
+            <div class="lg:col-span-8 flex flex-col gap-6">
+              <div class="flex items-center justify-between">
+                <h2
+                  class="text-[#111418] dark:text-white text-2xl font-bold leading-tight flex items-center gap-2"
+                >
+                  <span class="w-2 h-6 bg-primary rounded-full"></span>
+                  Tin mới nhất
+                </h2>
+                <div
+                  class="flex items-center gap-2 text-sm text-primary font-bold cursor-pointer hover:underline"
+                >
+                  Xem tất cả
+                  <span class="material-symbols-outlined text-sm"
+                    >arrow_forward</span
+                  >
+                </div>
+              </div>
+              <!-- Article List -->
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <!-- Article 1 -->
+                <article class="flex flex-col gap-3 group cursor-pointer">
+                  <div
+                    class="w-full aspect-[4/3] rounded-lg overflow-hidden bg-gray-200 relative"
+                  >
+                    <div
+                      class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-110"
+                      data-alt="Stone carving village"
+                      style="
+                        background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAsyeBworndmmPD1x6x5l7LjUfD_l9d0sPk5P0HXmdEc9aCxTSN26wTrY52t8aOX1_vm8S--abLe5pV7bINkIyJ0WjP8trfvm7cnx9_bQlAWic5ENWV2b8LyWQ_b2SrcgnQ7KkuZ_3ivDmz17BNgsyxlOd7wAhvAFBdqDrh3alTH3jN9-B30FrwjCMW1V1ZoI7XBeVbsO00ROJsFc_sEDxH-ktSq6fDofR8t3FUPulJrn_YpKzstYHkwzU93HLIdZpx7DWIo8sY4G0');
+                      "
+                    ></div>
+                  </div>
+                  <div class="flex flex-col gap-2">
+                    <div class="flex items-center gap-3 text-xs font-medium">
+                      <span
+                        class="text-primary bg-primary/10 px-2 py-0.5 rounded"
+                        >Làng nghề</span
+                      >
+                      <span class="text-gray-500 dark:text-gray-400"
+                        >15 Tháng 5, 2024</span
+                      >
+                    </div>
+                    <h3
+                      class="text-lg font-bold text-[#111418] dark:text-white group-hover:text-primary transition-colors"
+                    >
+                      Bảo tồn và phát huy giá trị làng đá mỹ nghệ Non Nước trong
+                      thời đại mới
+                    </h3>
+                    <p
+                      class="text-sm text-[#617589] dark:text-gray-400 line-clamp-2"
+                    >
+                      Những nghệ nhân trẻ đang tìm hướng đi mới, kết hợp giữa
+                      truyền thống và công nghệ hiện đại để đưa sản phẩm vươn
+                      xa.
+                    </p>
+                  </div>
+                </article>
+                <!-- Article 2 -->
+                <article class="flex flex-col gap-3 group cursor-pointer">
+                  <div
+                    class="w-full aspect-[4/3] rounded-lg overflow-hidden bg-gray-200 relative"
+                  >
+                    <div
+                      class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-110"
+                      data-alt="Beach cleanup"
+                      style="
+                        background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAr21SU0Yc6-RV40y3DfnoVNfNN14Svd8JF_zWCXN4n8xVuN5F7Eqm0Sz-SeHfLDuq0uYYiDQaEx2fgpatxurNJB_vrXH6kQDVa1EM4mjj9JIso3ZsaxoPa-XdFlI9i_Ipn3_ktaY0MU3D86-p8OAnLYFNjBRD0KEbpOCHLDV0yCcwYWoozeNLo7YJsbl4lUirw4YfXCP3HHoHqW8w6Qr3KLVxxFexWQ2wqQO17UJZxzTip4RKwdMaeMPSO9RSYB8N2IUnpaklBKpE');
+                      "
+                    ></div>
+                  </div>
+                  <div class="flex flex-col gap-2">
+                    <div class="flex items-center gap-3 text-xs font-medium">
+                      <span
+                        class="text-green-600 bg-green-100 dark:bg-green-900/30 px-2 py-0.5 rounded"
+                        >Cộng đồng</span
+                      >
+                      <span class="text-gray-500 dark:text-gray-400"
+                        >14 Tháng 5, 2024</span
+                      >
+                    </div>
+                    <h3
+                      class="text-lg font-bold text-[#111418] dark:text-white group-hover:text-primary transition-colors"
+                    >
+                      Ra quân "Ngày Chủ nhật Xanh - Sạch - Đẹp" tại bãi biển Non
+                      Nước
+                    </h3>
+                    <p
+                      class="text-sm text-[#617589] dark:text-gray-400 line-clamp-2"
+                    >
+                      Hơn 500 đoàn viên thanh niên và người dân địa phương tham
+                      gia dọn vệ sinh, bảo vệ môi trường biển.
+                    </p>
+                  </div>
+                </article>
+                <!-- Article 3 -->
+                <article class="flex flex-col gap-3 group cursor-pointer">
+                  <div
+                    class="w-full aspect-[4/3] rounded-lg overflow-hidden bg-gray-200 relative"
+                  >
+                    <div
+                      class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-110"
+                      data-alt="Pagoda interior"
+                      style="
+                        background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBE99v1TWhzbnauz2Ook2z5kbbQaiaPTK1rg10dk6k0p4FXuh7cCEYdyvbr5bJ6zjoEUMnE6Iwkr-KVX861jaOqgBg2AKilxP_YGLZ8VldH8M9TsK0EtI_BEURHXb2wd_m4SF9IeZAzlIOKy-tFbJeDOO2e717kusmrJom_Aw_99ohhQMk3qFNiej2Y4pdbgUt-lO7L-8NYPFZPhgLlgZZ_kIAkUMoSNNbdEkRss3r2q87rJZ_wIeRrumapWlrqXPFvpXDHWaix0Ww');
+                      "
+                    ></div>
+                  </div>
+                  <div class="flex flex-col gap-2">
+                    <div class="flex items-center gap-3 text-xs font-medium">
+                      <span
+                        class="text-red-600 bg-red-100 dark:bg-red-900/30 px-2 py-0.5 rounded"
+                        >Du lịch</span
+                      >
+                      <span class="text-gray-500 dark:text-gray-400"
+                        >12 Tháng 5, 2024</span
+                      >
+                    </div>
+                    <h3
+                      class="text-lg font-bold text-[#111418] dark:text-white group-hover:text-primary transition-colors"
+                    >
+                      Khám phá vẻ đẹp huyền bí của Động Huyền Không về đêm
+                    </h3>
+                    <p
+                      class="text-sm text-[#617589] dark:text-gray-400 line-clamp-2"
+                    >
+                      Tour du lịch đêm mới được thử nghiệm hứa hẹn mang lại trải
+                      nghiệm tâm linh độc đáo cho du khách.
+                    </p>
+                  </div>
+                </article>
+                <!-- Article 4 -->
+                <article class="flex flex-col gap-3 group cursor-pointer">
+                  <div
+                    class="w-full aspect-[4/3] rounded-lg overflow-hidden bg-gray-200 relative"
+                  >
+                    <div
+                      class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-110"
+                      data-alt="Meeting room"
+                      style="
+                        background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCsxTQyrYcQAXTvMGaaolKpRiGy2tReYb4Ta2nPd8iwIKcAbjyiEWv-nSPKPEk4oNskle4wF-Cgj1w3PMOuSfeqA1r8YWmvMN3wMSPAnN0VY13sQAhf0lrZlAlTdWUFneNGABovMwxWiL5oLC_tp_Ns0wlC_fRf1JGYRMDD3MPUiaCVwbPh6_ygoXhsd0AqtfKp96ejhO5dc6WBvX6DxBV_2gRaN6Hw1F1erA7lLlF4Hu3p0Rgj82YqQUqlRw3IWjMfYuDa9WsgHKw');
+                      "
+                    ></div>
+                  </div>
+                  <div class="flex flex-col gap-2">
+                    <div class="flex items-center gap-3 text-xs font-medium">
+                      <span
+                        class="text-blue-600 bg-blue-100 dark:bg-blue-900/30 px-2 py-0.5 rounded"
+                        >Chính quyền</span
+                      >
+                      <span class="text-gray-500 dark:text-gray-400"
+                        >10 Tháng 5, 2024</span
+                      >
+                    </div>
+                    <h3
+                      class="text-lg font-bold text-[#111418] dark:text-white group-hover:text-primary transition-colors"
+                    >
+                      Đối thoại trực tuyến: Giải đáp thắc mắc về thủ tục hành
+                      chính đất đai
+                    </h3>
+                    <p
+                      class="text-sm text-[#617589] dark:text-gray-400 line-clamp-2"
+                    >
+                      Lãnh đạo phường trực tiếp trả lời các câu hỏi của người
+                      dân liên quan đến quy hoạch và cấp sổ đỏ.
+                    </p>
+                  </div>
+                </article>
+              </div>
+              <!-- Pagination Button -->
+              <div class="flex justify-center mt-6">
+                <button
+                  class="flex items-center gap-2 px-6 py-3 rounded-lg border border-[#e5e7eb] dark:border-[#2a3441] bg-white dark:bg-[#1a2634] text-sm font-bold text-[#111418] dark:text-white hover:bg-gray-50 dark:hover:bg-gray-700 transition-colors"
+                >
+                  <span class="material-symbols-outlined text-sm">cached</span>
+                  Tải thêm tin tức
+                </button>
+              </div>
+            </div>
+            <!-- Right Column: Sidebar (4 cols) -->
+            <div class="lg:col-span-4 flex flex-col gap-8">
+              <!-- Event Widget -->
+              <div
+                class="bg-white dark:bg-[#1a2634] rounded-xl p-5 shadow-sm border border-gray-100 dark:border-gray-800"
+              >
+                <h3
+                  class="text-lg font-bold text-[#111418] dark:text-white mb-4 flex items-center gap-2"
+                >
+                  <span class="material-symbols-outlined text-primary"
+                    >event_upcoming</span
+                  >
+                  Sự kiện sắp tới
+                </h3>
+                <div class="flex flex-col gap-4">
+                  <div class="flex gap-4 items-start group cursor-pointer">
+                    <div
+                      class="flex flex-col items-center justify-center w-14 h-14 bg-primary/10 rounded-lg shrink-0 border border-primary/20"
+                    >
+                      <span class="text-xs font-bold text-primary uppercase"
+                        >Thg 6</span
+                      >
+                      <span
+                        class="text-xl font-black text-[#111418] dark:text-white"
+                        >05</span
+                      >
+                    </div>
+                    <div>
+                      <h4
+                        class="text-sm font-bold text-[#111418] dark:text-white group-hover:text-primary transition-colors"
+                      >
+                        Lễ hội Cầu Ngư 2024
+                      </h4>
+                      <div
+                        class="flex items-center gap-1 text-xs text-gray-500 mt-1"
+                      >
+                        <span class="material-symbols-outlined text-[12px]"
+                          >location_on</span
+                        >
+                        Bãi biển Mân Thái
+                      </div>
+                    </div>
+                  </div>
+                  <div class="w-full h-px bg-gray-100 dark:bg-gray-700"></div>
+                  <div class="flex gap-4 items-start group cursor-pointer">
+                    <div
+                      class="flex flex-col items-center justify-center w-14 h-14 bg-primary/10 rounded-lg shrink-0 border border-primary/20"
+                    >
+                      <span class="text-xs font-bold text-primary uppercase"
+                        >Thg 6</span
+                      >
+                      <span
+                        class="text-xl font-black text-[#111418] dark:text-white"
+                        >12</span
+                      >
+                    </div>
+                    <div>
+                      <h4
+                        class="text-sm font-bold text-[#111418] dark:text-white group-hover:text-primary transition-colors"
+                      >
+                        Triển lãm ảnh "Non Nước ngàn năm"
+                      </h4>
+                      <div
+                        class="flex items-center gap-1 text-xs text-gray-500 mt-1"
+                      >
+                        <span class="material-symbols-outlined text-[12px]"
+                          >location_on</span
+                        >
+                        Nhà văn hóa Phường
+                      </div>
+                    </div>
+                  </div>
+                  <div class="w-full h-px bg-gray-100 dark:bg-gray-700"></div>
+                  <div class="flex gap-4 items-start group cursor-pointer">
+                    <div
+                      class="flex flex-col items-center justify-center w-14 h-14 bg-primary/10 rounded-lg shrink-0 border border-primary/20"
+                    >
+                      <span class="text-xs font-bold text-primary uppercase"
+                        >Thg 6</span
+                      >
+                      <span
+                        class="text-xl font-black text-[#111418] dark:text-white"
+                        >20</span
+                      >
+                    </div>
+                    <div>
+                      <h4
+                        class="text-sm font-bold text-[#111418] dark:text-white group-hover:text-primary transition-colors"
+                      >
+                        Họp mặt doanh nghiệp địa phương Quý II
+                      </h4>
+                      <div
+                        class="flex items-center gap-1 text-xs text-gray-500 mt-1"
+                      >
+                        <span class="material-symbols-outlined text-[12px]"
+                          >schedule</span
+                        >
+                        08:00 Sáng
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <button
+                  class="w-full mt-5 py-2 text-sm font-medium text-primary hover:bg-primary/5 rounded transition-colors text-center"
+                >
+                  Xem lịch sự kiện
+                </button>
+              </div>
+              <!-- Most Read Widget -->
+              <div class="flex flex-col gap-4">
+                <h3
+                  class="text-lg font-bold text-[#111418] dark:text-white flex items-center gap-2"
+                >
+                  <span class="material-symbols-outlined text-orange-500"
+                    >trending_up</span
+                  >
+                  Tin xem nhiều
+                </h3>
+                <div class="flex gap-3 items-center group cursor-pointer">
+                  <span
+                    class="text-2xl font-black text-gray-200 dark:text-gray-700 group-hover:text-primary transition-colors"
+                    >1</span
+                  >
+                  <p
+                    class="text-sm font-medium text-[#111418] dark:text-white group-hover:text-primary transition-colors"
+                  >
+                    Quy hoạch mới khu danh thắng Ngũ Hành Sơn đến năm 2030
+                  </p>
+                </div>
+                <div class="flex gap-3 items-center group cursor-pointer">
+                  <span
+                    class="text-2xl font-black text-gray-200 dark:text-gray-700 group-hover:text-primary transition-colors"
+                    >2</span
+                  >
+                  <p
+                    class="text-sm font-medium text-[#111418] dark:text-white group-hover:text-primary transition-colors"
+                  >
+                    Lịch cắt điện và bảo trì lưới điện tháng 5/2024
+                  </p>
+                </div>
+                <div class="flex gap-3 items-center group cursor-pointer">
+                  <span
+                    class="text-2xl font-black text-gray-200 dark:text-gray-700 group-hover:text-primary transition-colors"
+                    >3</span
+                  >
+                  <p
+                    class="text-sm font-medium text-[#111418] dark:text-white group-hover:text-primary transition-colors"
+                  >
+                    Hướng dẫn đăng ký tạm trú tạm vắng online qua VNeID
+                  </p>
+                </div>
+              </div>
+              <!-- Newsletter -->
+              <div
+                class="bg-gradient-to-br from-primary to-blue-600 rounded-xl p-6 text-white text-center"
+              >
+                <div
+                  class="size-12 bg-white/20 rounded-full flex items-center justify-center mx-auto mb-3"
+                >
+                  <span class="material-symbols-outlined text-2xl">mail</span>
+                </div>
+                <h4 class="font-bold text-lg mb-2">Đăng ký nhận tin</h4>
+                <p class="text-sm text-blue-100 mb-4">
+                  Nhận thông báo về các sự kiện văn hóa và thông tin quan trọng
+                  qua email.
+                </p>
+                <div class="flex flex-col gap-2">
+                  <input
+                    class="w-full px-3 py-2 rounded-lg text-[#111418] text-sm border-none focus:ring-2 focus:ring-white/50"
+                    placeholder="Email của bạn"
+                    type="email"
+                  />
+                  <button
+                    class="w-full py-2 bg-[#101922] hover:bg-black text-white font-bold text-sm rounded-lg transition-colors"
+                  >
+                    Đăng ký ngay
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </main>
+      <!-- Footer -->
+      <footer
+        class="bg-white dark:bg-[#1a2634] border-t border-gray-200 dark:border-gray-800 mt-12 py-10 px-4 md:px-10 lg:px-40"
+      >
+        <div
+          class="max-w-[1200px] mx-auto w-full flex flex-col md:flex-row justify-between gap-8"
+        >
+          <div class="flex flex-col gap-4 max-w-sm">
+            <div class="flex items-center gap-2 text-[#111418] dark:text-white">
+              <span class="material-symbols-outlined text-primary text-3xl"
+                >account_balance</span
+              >
+              <h2 class="text-lg font-bold">UBND Phường Ngũ Hành Sơn</h2>
+            </div>
+            <p class="text-sm text-[#617589] dark:text-gray-400">
+              Cơ quan chủ quản: Ủy ban Nhân dân Phường Ngũ Hành Sơn<br />
+              Địa chỉ: Số 01 Lê Văn Hiến, Quận Ngũ Hành Sơn, TP. Đà Nẵng
+            </p>
+            <div class="flex gap-4 mt-2">
+              <a class="text-gray-400 hover:text-primary" href="#"
+                ><span class="material-symbols-outlined">public</span></a
+              >
+              <a class="text-gray-400 hover:text-primary" href="#"
+                ><span class="material-symbols-outlined"
+                  >alternate_email</span
+                ></a
+              >
+              <a class="text-gray-400 hover:text-primary" href="#"
+                ><span class="material-symbols-outlined">call</span></a
+              >
+            </div>
+          </div>
+          <div class="grid grid-cols-2 md:grid-cols-3 gap-8 text-sm">
+            <div class="flex flex-col gap-2">
+              <h4 class="font-bold text-[#111418] dark:text-white mb-2">
+                Liên kết
+              </h4>
+              <a
+                class="text-[#617589] dark:text-gray-400 hover:text-primary"
+                href="#"
+                >Trang chủ</a
+              >
+              <a
+                class="text-[#617589] dark:text-gray-400 hover:text-primary"
+                href="#"
+                >Giới thiệu</a
+              >
+              <a
+                class="text-[#617589] dark:text-gray-400 hover:text-primary"
+                href="#"
+                >Cơ cấu tổ chức</a
+              >
+            </div>
+            <div class="flex flex-col gap-2">
+              <h4 class="font-bold text-[#111418] dark:text-white mb-2">
+                Dịch vụ
+              </h4>
+              <a
+                class="text-[#617589] dark:text-gray-400 hover:text-primary"
+                href="#"
+                >Dịch vụ công</a
+              >
+              <a
+                class="text-[#617589] dark:text-gray-400 hover:text-primary"
+                href="#"
+                >Tra cứu hồ sơ</a
+              >
+              <a
+                class="text-[#617589] dark:text-gray-400 hover:text-primary"
+                href="#"
+                >Góp ý &amp; Phản ánh</a
+              >
+            </div>
+            <div class="flex flex-col gap-2">
+              <h4 class="font-bold text-[#111418] dark:text-white mb-2">
+                Hỗ trợ
+              </h4>
+              <a
+                class="text-[#617589] dark:text-gray-400 hover:text-primary"
+                href="#"
+                >Bản đồ du lịch</a
+              >
+              <a
+                class="text-[#617589] dark:text-gray-400 hover:text-primary"
+                href="#"
+                >Đường dây nóng</a
+              >
+              <a
+                class="text-[#617589] dark:text-gray-400 hover:text-primary"
+                href="#"
+                >Liên hệ</a
+              >
+            </div>
+          </div>
+        </div>
+        <div
+          class="max-w-[1200px] mx-auto w-full border-t border-gray-100 dark:border-gray-700 mt-8 pt-6 text-center text-xs text-gray-400"
+        >
+          © 2024 UBND Phường Ngũ Hành Sơn. All rights reserved.
+        </div>
+      </footer>
+    </div>
+    <script>
+      // Simple script to set current date
+      const dateElement = document.getElementById("current-date");
+      const options = {
+        weekday: "long",
+        year: "numeric",
+        month: "long",
+        day: "numeric",
+      };
+      dateElement.textContent = new Date().toLocaleDateString("vi-VN", options);
+    </script>
+  </body>
+</html>

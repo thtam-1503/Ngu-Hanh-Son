@@ -1,0 +1,736 @@
+<!DOCTYPE html>
+
+<html class="light" lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Văn hóa Ngũ Hành Sơn</title>
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;700;900&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      rel="stylesheet"
+    />
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#137fec",
+              "background-light": "#f6f7f8",
+              "background-dark": "#101922",
+              "accent-red": "#A52A2A", // Adding the Deep Temple Red for specific cultural headers
+              "accent-gold": "#D4AF37", // Adding Gold for icons
+            },
+            fontFamily: {
+              display: ["Public Sans", "sans-serif"],
+            },
+            borderRadius: {
+              DEFAULT: "0.25rem",
+              lg: "0.5rem",
+              xl: "0.75rem",
+              full: "9999px",
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      /* Custom scrollbar for better aesthetics */
+      ::-webkit-scrollbar {
+        width: 8px;
+      }
+      ::-webkit-scrollbar-track {
+        background: #f1f1f1;
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #888;
+        border-radius: 4px;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: #555;
+      }
+    </style>
+  </head>
+  <body
+    class="bg-background-light dark:bg-background-dark text-[#111418] font-display antialiased overflow-x-hidden"
+  >
+    <div class="relative flex flex-col min-h-screen w-full">
+      <!-- Navbar -->
+      <header
+        class="sticky top-0 z-50 bg-white/95 backdrop-blur-sm border-b border-solid border-b-[#f0f2f4] shadow-sm"
+      >
+        <div
+          class="px-4 md:px-10 py-3 flex items-center justify-between max-w-[1280px] mx-auto w-full"
+        >
+          <div class="flex items-center gap-8">
+            <div class="flex items-center gap-3 text-[#111418]">
+              <div class="size-8 text-primary flex items-center justify-center">
+                <span class="material-symbols-outlined text-3xl"
+                  >landscape</span
+                >
+              </div>
+              <h2
+                class="text-[#111418] text-lg font-bold leading-tight tracking-[-0.015em]"
+              >
+                Ngũ Hành Sơn
+              </h2>
+            </div>
+            <nav class="hidden lg:flex items-center gap-6">
+              <a
+                class="text-[#111418] text-sm font-medium hover:text-primary transition-colors"
+                href="/Home_NHS/code.html"
+                >Trang chủ</a
+              >
+              <a
+                class="text-[#111418] text-sm font-medium hover:text-primary transition-colors"
+                href="#history"
+                >Lịch sử</a
+              >
+              <a
+                class="text-[#111418] text-sm font-medium hover:text-primary transition-colors"
+                href="#heritage"
+                >Di sản</a
+              >
+              <a
+                class="text-[#111418] text-sm font-medium hover:text-primary transition-colors"
+                href="#festival"
+                >Lễ hội</a
+              >
+              <a
+                class="text-[#111418] text-sm font-medium hover:text-primary transition-colors"
+                href="/thuVienAnhVid_NHS/code.html"
+                >Thư viện</a
+              >
+              <a
+                class="text-[#111418] text-sm font-medium hover:text-primary transition-colors"
+                href="/lienHe_NHS/code.html"
+                >Liên hệ</a
+              >
+            </nav>
+          </div>
+          <div class="flex items-center gap-4">
+            <label
+              class="hidden md:flex flex-col min-w-40 !h-10 max-w-64 relative group"
+            >
+              <div
+                class="flex w-full flex-1 items-stretch rounded-lg h-full bg-[#f0f2f4] group-focus-within:ring-2 ring-primary/20 transition-all"
+              >
+                <div
+                  class="text-[#617589] flex border-none items-center justify-center pl-4 pr-2"
+                >
+                  <span class="material-symbols-outlined text-[20px]"
+                    >search</span
+                  >
+                </div>
+                <input
+                  class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-[#111418] focus:outline-0 focus:ring-0 border-none bg-transparent h-full placeholder:text-[#617589] px-2 text-sm font-normal leading-normal"
+                  placeholder="Tìm kiếm..."
+                />
+              </div>
+            </label>
+            <button
+              class="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary hover:bg-primary/90 transition-colors text-white text-sm font-bold leading-normal tracking-[0.015em] shadow-md hover:shadow-lg"
+            >
+              <span class="truncate">Đặt tour</span>
+            </button>
+            <button
+              class="lg:hidden flex items-center justify-center text-[#111418]"
+            >
+              <span class="material-symbols-outlined">menu</span>
+            </button>
+          </div>
+        </div>
+      </header>
+      <!-- Hero Section -->
+      <div
+        class="relative w-full h-[600px] md:h-[700px] flex items-center justify-center overflow-hidden"
+      >
+        <!-- Background Image with Overlay -->
+        <div class="absolute inset-0 z-0">
+          <img
+            alt="Toàn cảnh núi Ngũ Hành Sơn hùng vĩ"
+            class="w-full h-full object-cover"
+            data-alt="Scenic view of marble mountains with green vegetation and temples"
+            src="https://thiennhienmoitruong.vn/upload/images/btv/btv5/danh-thang-ngu-hanh-son-da-nang-01-1024x574-1547517953353.jpg"
+          />
+          <div
+            class="absolute inset-0 bg-gradient-to-b from-black/30 via-black/40 to-black/70"
+          ></div>
+        </div>
+        <div
+          class="relative z-10 text-center px-4 max-w-4xl mx-auto flex flex-col gap-6 items-center animate-fade-in-up"
+        >
+          <span
+            class="text-white/90 font-medium tracking-widest uppercase text-sm md:text-base mb-2 border-b border-white/30 pb-2"
+            >Di tích Quốc gia đặc biệt</span
+          >
+          <h1
+            class="text-white text-5xl md:text-7xl font-black leading-tight tracking-[-0.033em] drop-shadow-lg"
+          >
+            Văn hóa Ngũ Hành Sơn
+          </h1>
+          <p
+            class="text-white/90 text-lg md:text-xl font-normal leading-relaxed max-w-2xl drop-shadow-md"
+          >
+            Hồn Đá, Tình Người - Khám phá vẻ đẹp bất tận của di sản tâm linh và
+            làng nghề truyền thống lâu đời.
+          </p>
+          <div class="flex gap-4 mt-4">
+            <button
+              class="flex items-center gap-2 cursor-pointer justify-center rounded-full h-12 px-8 bg-primary hover:bg-primary/90 text-white text-base font-bold transition-all transform hover:scale-105 shadow-lg"
+            >
+              <span>Khám phá ngay</span>
+              <span class="material-symbols-outlined text-[20px]"
+                >arrow_downward</span
+              >
+            </button>
+            <button
+              class="flex items-center gap-2 cursor-pointer justify-center rounded-full h-12 px-8 bg-white/10 hover:bg-white/20 backdrop-blur-md border border-white/30 text-white text-base font-bold transition-all"
+            >
+              <span class="material-symbols-outlined text-[20px]"
+                >play_circle</span
+              >
+              <span>Xem Video</span>
+            </button>
+          </div>
+        </div>
+      </div>
+      <div class="layout-container flex flex-col items-center w-full">
+        <div
+          class="layout-content-container flex flex-col max-w-[1200px] w-full px-4 md:px-10 py-10 md:py-20 gap-16"
+        >
+          <!-- History Section -->
+          <div class="scroll-mt-24" id="history">
+            <div
+              class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10 border-b border-[#e5e7eb] pb-6"
+            >
+              <div>
+                <span
+                  class="text-accent-red font-bold tracking-wider uppercase text-sm"
+                  >Hành trình ngàn năm</span
+                >
+                <h2
+                  class="text-[#111418] text-3xl md:text-4xl font-bold leading-tight mt-2"
+                >
+                  Dòng chảy Lịch sử
+                </h2>
+              </div>
+              <p class="text-[#617589] max-w-lg text-sm md:text-base">
+                Từ truyền thuyết trứng Rồng đến di tích cấp quốc gia đặc biệt,
+                mỗi hòn núi đều mang trong mình những câu chuyện lịch sử hào
+                hùng.
+              </p>
+            </div>
+            <div
+              class="grid grid-cols-[50px_1fr] md:grid-cols-[80px_1fr] gap-x-4 md:gap-x-8"
+            >
+              <!-- Timeline Item 1 -->
+              <div class="flex flex-col items-center gap-2 pt-2">
+                <div
+                  class="size-10 rounded-full bg-accent-gold/10 flex items-center justify-center text-accent-gold"
+                >
+                  <span class="material-symbols-outlined">auto_stories</span>
+                </div>
+                <div
+                  class="w-[2px] bg-[#dbe0e6] h-full grow min-h-[60px]"
+                ></div>
+              </div>
+              <div class="flex flex-col pb-8 group">
+                <div
+                  class="bg-white p-6 rounded-xl border border-[#e5e7eb] shadow-sm hover:shadow-md transition-shadow"
+                >
+                  <div class="flex justify-between items-start mb-2">
+                    <h3 class="text-[#111418] text-xl font-bold">
+                      Truyền thuyết Ngũ Hành
+                    </h3>
+                    <span
+                      class="px-3 py-1 bg-[#f0f2f4] rounded-full text-xs font-semibold text-[#617589]"
+                      >Thế kỷ 15</span
+                    >
+                  </div>
+                  <p class="text-[#617589]">
+                    Gắn liền với sự tích Rồng thiêng đẻ trứng, vỏ trứng vỡ ra
+                    tạo thành 5 ngọn núi Kim, Mộc, Thủy, Hỏa, Thổ.
+                  </p>
+                </div>
+              </div>
+              <!-- Timeline Item 2 -->
+              <div class="flex flex-col items-center gap-2">
+                <div class="w-[2px] bg-[#dbe0e6] h-4"></div>
+                <div
+                  class="size-10 rounded-full bg-accent-gold/10 flex items-center justify-center text-accent-gold"
+                >
+                  <span class="material-symbols-outlined">architecture</span>
+                </div>
+                <div
+                  class="w-[2px] bg-[#dbe0e6] h-full grow min-h-[60px]"
+                ></div>
+              </div>
+              <div class="flex flex-col pb-8">
+                <div
+                  class="bg-white p-6 rounded-xl border border-[#e5e7eb] shadow-sm hover:shadow-md transition-shadow"
+                >
+                  <div class="flex justify-between items-start mb-2">
+                    <h3 class="text-[#111418] text-xl font-bold">
+                      Dấu ấn văn hóa Champa
+                    </h3>
+                    <span
+                      class="px-3 py-1 bg-[#f0f2f4] rounded-full text-xs font-semibold text-[#617589]"
+                      >Thế kỷ 17</span
+                    >
+                  </div>
+                  <p class="text-[#617589]">
+                    Những dấu tích đền tháp và tượng thờ của người Chăm vẫn còn
+                    hiện hữu trong các hang động linh thiêng.
+                  </p>
+                </div>
+              </div>
+              <!-- Timeline Item 3 -->
+              <div class="flex flex-col items-center gap-2">
+                <div class="w-[2px] bg-[#dbe0e6] h-4"></div>
+                <div
+                  class="size-10 rounded-full bg-accent-gold/10 flex items-center justify-center text-accent-gold"
+                >
+                  <span class="material-symbols-outlined">foundation</span>
+                </div>
+                <div
+                  class="w-[2px] bg-[#dbe0e6] h-full grow min-h-[60px]"
+                ></div>
+              </div>
+              <div class="flex flex-col pb-8">
+                <div
+                  class="bg-white p-6 rounded-xl border border-[#e5e7eb] shadow-sm hover:shadow-md transition-shadow"
+                >
+                  <div class="flex justify-between items-start mb-2">
+                    <h3 class="text-[#111418] text-xl font-bold">
+                      Thành lập Làng đá Non Nước
+                    </h3>
+                    <span
+                      class="px-3 py-1 bg-[#f0f2f4] rounded-full text-xs font-semibold text-[#617589]"
+                      >Thế kỷ 18</span
+                    >
+                  </div>
+                  <p class="text-[#617589]">
+                    Khởi nguồn từ cụ tổ Huỳnh Bá Quát, làng nghề đã phát triển
+                    rực rỡ và trở thành di sản văn hóa phi vật thể.
+                  </p>
+                </div>
+              </div>
+              <!-- Timeline Item 4 -->
+              <div class="flex flex-col items-center gap-2">
+                <div class="w-[2px] bg-[#dbe0e6] h-4"></div>
+                <div
+                  class="size-10 rounded-full bg-primary/10 flex items-center justify-center text-primary"
+                >
+                  <span class="material-symbols-outlined">verified</span>
+                </div>
+              </div>
+              <div class="flex flex-col pb-2">
+                <div
+                  class="bg-white p-6 rounded-xl border border-primary/20 shadow-sm hover:shadow-md transition-shadow relative overflow-hidden"
+                >
+                  <div class="absolute top-0 right-0 p-2 opacity-5">
+                    <span class="material-symbols-outlined text-6xl"
+                      >stars</span
+                    >
+                  </div>
+                  <div
+                    class="flex justify-between items-start mb-2 relative z-10"
+                  >
+                    <h3 class="text-[#111418] text-xl font-bold text-primary">
+                      Di tích Quốc gia đặc biệt
+                    </h3>
+                    <span
+                      class="px-3 py-1 bg-primary/10 rounded-full text-xs font-semibold text-primary"
+                      >Năm 2018</span
+                    >
+                  </div>
+                  <p class="text-[#617589] relative z-10">
+                    Thủ tướng Chính phủ ký quyết định xếp hạng danh thắng Ngũ
+                    Hành Sơn là di tích quốc gia đặc biệt.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Heritage Section (Cards) -->
+          <div class="scroll-mt-24" id="heritage">
+            <div class="flex flex-col items-center text-center mb-12">
+              <span
+                class="text-accent-red font-bold tracking-wider uppercase text-sm mb-2"
+                >Giá trị trường tồn</span
+              >
+              <h2
+                class="text-[#111418] text-3xl md:text-4xl font-bold leading-tight"
+              >
+                Di sản Văn hóa &amp; Tâm linh
+              </h2>
+              <div class="w-20 h-1 bg-accent-gold mt-4 rounded-full"></div>
+            </div>
+            <div
+              class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8"
+            >
+              <!-- Card 1 -->
+              <div
+                class="group flex flex-col rounded-xl overflow-hidden bg-white shadow-lg hover:shadow-xl transition-all hover:-translate-y-1"
+              >
+                <div class="h-48 overflow-hidden relative">
+                  <div
+                    class="absolute top-3 left-3 bg-white/90 backdrop-blur px-3 py-1 rounded-full text-xs font-bold text-[#111418] flex items-center gap-1"
+                  >
+                    <span
+                      class="material-symbols-outlined text-sm text-accent-red"
+                      >temple_buddhist</span
+                    >
+                    Tâm linh
+                  </div>
+                  <img
+                    alt="Chùa Tam Thai cổ kính"
+                    class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+                    data-alt="Ancient Tam Thai Pagoda entrance"
+                    src="https://statics.vinpearl.com/chua-tam-thai-2_1634099741.jpg"
+                  />
+                </div>
+                <div class="p-6 flex flex-col flex-1">
+                  <h3
+                    class="text-xl font-bold text-[#111418] mb-2 group-hover:text-primary transition-colors"
+                  >
+                    Chùa Tam Thai
+                  </h3>
+                  <p class="text-[#617589] text-sm leading-relaxed mb-4 flex-1">
+                    Ngôi chùa cổ nhất tại Ngũ Hành Sơn, được phong Quốc tự dưới
+                    triều Nguyễn, lưu giữ nhiều bảo vật quý giá.
+                  </p>
+                  <a
+                    class="inline-flex items-center text-primary text-sm font-bold hover:underline gap-1"
+                    href="#"
+                  >
+                    Xem chi tiết
+                    <span class="material-symbols-outlined text-sm"
+                      >arrow_forward</span
+                    >
+                  </a>
+                </div>
+              </div>
+              <!-- Card 2 -->
+              <div
+                class="group flex flex-col rounded-xl overflow-hidden bg-white shadow-lg hover:shadow-xl transition-all hover:-translate-y-1"
+              >
+                <div class="h-48 overflow-hidden relative">
+                  <div
+                    class="absolute top-3 left-3 bg-white/90 backdrop-blur px-3 py-1 rounded-full text-xs font-bold text-[#111418] flex items-center gap-1"
+                  >
+                    <span
+                      class="material-symbols-outlined text-sm text-accent-gold"
+                      >landscape</span
+                    >
+                    Thắng cảnh
+                  </div>
+                  <img
+                    alt="Động Huyền Không huyền ảo"
+                    class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+                    data-alt="Huyen Khong Cave interior with light beams"
+                    src="https://cdn3.ivivu.com/2022/09/dong-huyen-khong-ivivu.jpeg"
+                  />
+                </div>
+                <div class="p-6 flex flex-col flex-1">
+                  <h3
+                    class="text-xl font-bold text-[#111418] mb-2 group-hover:text-primary transition-colors"
+                  >
+                    Động Huyền Không
+                  </h3>
+                  <p class="text-[#617589] text-sm leading-relaxed mb-4 flex-1">
+                    Hang động lộ thiên đẹp nhất với vòm trời tự nhiên, nơi giao
+                    hòa giữa đất trời và không gian tâm linh tịch mịch.
+                  </p>
+                  <a
+                    class="inline-flex items-center text-primary text-sm font-bold hover:underline gap-1"
+                    href="#"
+                  >
+                    Xem chi tiết
+                    <span class="material-symbols-outlined text-sm"
+                      >arrow_forward</span
+                    >
+                  </a>
+                </div>
+              </div>
+              <!-- Card 3 -->
+              <div
+                class="group flex flex-col rounded-xl overflow-hidden bg-white shadow-lg hover:shadow-xl transition-all hover:-translate-y-1"
+              >
+                <div class="h-48 overflow-hidden relative">
+                  <div
+                    class="absolute top-3 left-3 bg-white/90 backdrop-blur px-3 py-1 rounded-full text-xs font-bold text-[#111418] flex items-center gap-1"
+                  >
+                    <span
+                      class="material-symbols-outlined text-sm text-blue-600"
+                      >humerus</span
+                    >
+                    Làng nghề
+                  </div>
+                  <img
+                    alt="Làng đá mỹ nghệ Non Nước"
+                    class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+                    data-alt="Artisan carving stone statue"
+                    src="https://nguhanhson.danang.gov.vn/documents/20121/37701/langda+1.jpg/3978ae96-279b-4265-8f3b-eb1b1d957ec0?t=1675239774634"
+                  />
+                </div>
+                <div class="p-6 flex flex-col flex-1">
+                  <h3
+                    class="text-xl font-bold text-[#111418] mb-2 group-hover:text-primary transition-colors"
+                  >
+                    Làng đá Non Nước
+                  </h3>
+                  <p class="text-[#617589] text-sm leading-relaxed mb-4 flex-1">
+                    Làng nghề truyền thống hơn 400 năm tuổi, nơi những khối đá
+                    vô tri được thổi hồn thành tác phẩm nghệ thuật.
+                  </p>
+                  <a
+                    class="inline-flex items-center text-primary text-sm font-bold hover:underline gap-1"
+                    href="#"
+                  >
+                    Xem chi tiết
+                    <span class="material-symbols-outlined text-sm"
+                      >arrow_forward</span
+                    >
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Video Feature Section -->
+          <div
+            class="w-full rounded-2xl overflow-hidden relative bg-[#111418] group cursor-pointer shadow-2xl"
+          >
+            <div class="absolute inset-0 opacity-60">
+              <img
+                alt="Video background"
+                class="w-full h-full object-cover"
+                data-alt="Close up of dragon statue detail"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuC1gkcfvvR-WxLd4Ke0EQVA3UlxV2aT2BPn_NJohi5b_4ZBPuiJCgS2n89zTaF0Ljeg_jNdcVD7eO0vIUNt4eWS6vqzVBJWWAgsSW3xX9OWZTKr2-oMmn44n3W1ERfNWdmA-MI-t2HF2VDpsiYVn2fGguna0rOqEaL_feVNWJLee-XrbJ6djtOH8-Fb2ZRofHz2RM004aPxDIJQYzlu2pZ_8aEQL0MpFv1OcLtEkXLGrmdrxwkY7rf2s58EPz2GZesPn3vwNLd-STg"
+              />
+            </div>
+            <div
+              class="relative z-10 py-20 px-6 md:px-20 flex flex-col items-center justify-center text-center gap-6"
+            >
+              <div
+                class="size-20 rounded-full bg-white/20 backdrop-blur-sm border-2 border-white flex items-center justify-center group-hover:scale-110 transition-transform duration-300"
+              >
+                <span class="material-symbols-outlined text-white text-5xl"
+                  >play_arrow</span
+                >
+              </div>
+              <div class="max-w-2xl">
+                <h2
+                  class="text-white text-3xl md:text-5xl font-black tracking-tight mb-4"
+                >
+                  Chuyện kể từ Đá
+                </h2>
+                <p class="text-white/80 text-lg">
+                  Lắng nghe nhịp thở của thời gian qua những thước phim tư liệu
+                  quý giá về quá trình hình thành và phát triển của vùng đất địa
+                  linh nhân kiệt.
+                </p>
+              </div>
+            </div>
+          </div>
+          <!-- Festival & Gallery -->
+          <div
+            class="scroll-mt-24 grid lg:grid-cols-2 gap-12 items-center"
+            id="festival"
+          >
+            <div class="flex flex-col gap-6 order-2 lg:order-1">
+              <div
+                class="inline-flex items-center gap-2 text-accent-red font-bold uppercase tracking-wider text-sm"
+              >
+                <span class="material-symbols-outlined">celebration</span>
+                Lễ hội truyền thống
+              </div>
+              <h2 class="text-[#111418] text-4xl font-bold leading-tight">
+                Lễ hội Quán Thế Âm - Ngũ Hành Sơn
+              </h2>
+              <p class="text-[#617589] text-lg leading-relaxed">
+                Một trong 15 lễ hội lớn nhất cả nước, diễn ra vào ngày 19/2 âm
+                lịch hàng năm. Đây là dịp để du khách đắm mình trong không gian
+                văn hóa tâm linh, cầu nguyện quốc thái dân an và thưởng thức các
+                hoạt động nghệ thuật đặc sắc.
+              </p>
+              <ul class="flex flex-col gap-3 mt-2">
+                <li class="flex items-start gap-3">
+                  <span class="material-symbols-outlined text-primary mt-1"
+                    >check_circle</span
+                  >
+                  <span class="text-[#111418]"
+                    >Nghi thức rước tượng Quán Thế Âm</span
+                  >
+                </li>
+                <li class="flex items-start gap-3">
+                  <span class="material-symbols-outlined text-primary mt-1"
+                    >check_circle</span
+                  >
+                  <span class="text-[#111418]"
+                    >Hội đua thuyền trên sông Cổ Cò</span
+                  >
+                </li>
+                <li class="flex items-start gap-3">
+                  <span class="material-symbols-outlined text-primary mt-1"
+                    >check_circle</span
+                  >
+                  <span class="text-[#111418]">Thi điêu khắc đá mỹ nghệ</span>
+                </li>
+              </ul>
+              <button
+                class="mt-4 w-fit px-6 py-3 bg-[#f0f2f4] text-[#111418] font-bold rounded-lg hover:bg-[#e2e4e8] transition-colors flex items-center gap-2"
+              >
+                Xem lịch trình lễ hội
+                <span class="material-symbols-outlined text-sm"
+                  >calendar_month</span
+                >
+              </button>
+            </div>
+            <div class="grid grid-cols-2 gap-4 order-1 lg:order-2">
+              <img
+                alt="Lễ hội 1"
+                class="rounded-lg w-full h-64 object-cover -translate-y-8 shadow-lg"
+                data-alt="People praying at festival"
+                src="https://danangfantasticity.com/wp-content/uploads/2025/03/to-chuc-le-hoi-quan-the-am-ngu-hanh-son-thanh-pho-da-nang-nam-2025.jpg"
+              />
+              <img
+                alt="Lễ hội 2"
+                class="rounded-lg w-full h-64 object-cover translate-y-8 shadow-lg"
+                data-alt="Lanterns lighting up the night"
+                src="https://statics.vinpearl.com/le-hoi-quan-the-am-04_1636731294.jpg"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Footer -->
+      <footer class="bg-[#fcfcfc] border-t border-[#f0f2f4] pt-16 pb-8">
+        <div class="max-w-[1200px] mx-auto px-4 md:px-10">
+          <div
+            class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 mb-12"
+          >
+            <div class="flex flex-col gap-4">
+              <div class="flex items-center gap-3 text-[#111418]">
+                <div
+                  class="size-8 text-primary flex items-center justify-center"
+                >
+                  <span class="material-symbols-outlined text-3xl"
+                    >landscape</span
+                  >
+                </div>
+                <h2 class="text-[#111418] text-lg font-bold">Ngũ Hành Sơn</h2>
+              </div>
+              <p class="text-[#617589] text-sm leading-relaxed">
+                Cổng thông tin quảng bá du lịch và bảo tồn văn hóa Phường Ngũ
+                Hành Sơn. Kết nối quá khứ, kiến tạo tương lai.
+              </p>
+              <div class="flex gap-4 mt-2">
+                <a
+                  class="text-[#617589] hover:text-primary transition-colors"
+                  href="#"
+                  ><span class="material-symbols-outlined">public</span></a
+                >
+                <a
+                  class="text-[#617589] hover:text-primary transition-colors"
+                  href="#"
+                  ><span class="material-symbols-outlined">share</span></a
+                >
+                <a
+                  class="text-[#617589] hover:text-primary transition-colors"
+                  href="#"
+                  ><span class="material-symbols-outlined">mail</span></a
+                >
+              </div>
+            </div>
+            <div class="flex flex-col gap-4">
+              <h3 class="text-[#111418] font-bold text-base">Khám phá</h3>
+              <div class="flex flex-col gap-2">
+                <a class="text-[#617589] hover:text-primary text-sm" href="#"
+                  >Điểm đến nổi bật</a
+                >
+                <a class="text-[#617589] hover:text-primary text-sm" href="#"
+                  >Tour du lịch</a
+                >
+                <a class="text-[#617589] hover:text-primary text-sm" href="#"
+                  >Lưu trú &amp; Ẩm thực</a
+                >
+                <a class="text-[#617589] hover:text-primary text-sm" href="#"
+                  >Bản đồ di sản</a
+                >
+              </div>
+            </div>
+            <div class="flex flex-col gap-4">
+              <h3 class="text-[#111418] font-bold text-base">
+                Hỗ trợ du khách
+              </h3>
+              <div class="flex flex-col gap-2">
+                <a class="text-[#617589] hover:text-primary text-sm" href="#"
+                  >Trung tâm hỗ trợ</a
+                >
+                <a class="text-[#617589] hover:text-primary text-sm" href="#"
+                  >Hotline: 1900 xxxx</a
+                >
+                <a class="text-[#617589] hover:text-primary text-sm" href="#"
+                  >Quy định tham quan</a
+                >
+                <a class="text-[#617589] hover:text-primary text-sm" href="#"
+                  >Góp ý &amp; Phản ánh</a
+                >
+              </div>
+            </div>
+            <div class="flex flex-col gap-4">
+              <h3 class="text-[#111418] font-bold text-base">
+                Đăng ký nhận tin
+              </h3>
+              <p class="text-[#617589] text-sm">
+                Nhận thông tin về các sự kiện văn hóa và lễ hội sắp diễn ra.
+              </p>
+              <div class="flex w-full">
+                <input
+                  class="flex-1 bg-white border border-[#dbe0e6] rounded-l-lg px-3 py-2 text-sm focus:outline-none focus:border-primary"
+                  placeholder="Email của bạn"
+                  type="email"
+                />
+                <button
+                  class="bg-primary text-white px-4 py-2 rounded-r-lg hover:bg-primary/90 transition-colors"
+                >
+                  <span class="material-symbols-outlined text-sm">send</span>
+                </button>
+              </div>
+            </div>
+          </div>
+          <div
+            class="border-t border-[#f0f2f4] pt-8 flex flex-col md:flex-row justify-between items-center gap-4"
+          >
+            <p class="text-[#9aa2ac] text-xs text-center md:text-left">
+              © 2023 UBND Phường Ngũ Hành Sơn. Bảo lưu mọi quyền.
+            </p>
+            <div class="flex gap-6">
+              <a class="text-[#9aa2ac] hover:text-[#111418] text-xs" href="#"
+                >Chính sách bảo mật</a
+              >
+              <a class="text-[#9aa2ac] hover:text-[#111418] text-xs" href="#"
+                >Điều khoản sử dụng</a
+              >
+            </div>
+          </div>
+        </div>
+      </footer>
+    </div>
+  </body>
+</html>

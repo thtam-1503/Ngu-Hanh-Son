@@ -1,0 +1,709 @@
+<!DOCTYPE html>
+
+<html class="light" lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Thư viện ảnh và Video Ngũ Hành Sơn</title>
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;700;900&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#137fec",
+              "background-light": "#f6f7f8",
+              "background-dark": "#101922",
+            },
+            fontFamily: {
+              display: ["Public Sans", "sans-serif"],
+            },
+            borderRadius: {
+              DEFAULT: "0.25rem",
+              lg: "0.5rem",
+              xl: "0.75rem",
+              full: "9999px",
+            },
+          },
+        },
+      };
+    </script>
+  </head>
+  <body
+    class="bg-background-light dark:bg-background-dark text-[#111418] dark:text-white font-display"
+  >
+    <div
+      class="relative flex h-auto min-h-screen w-full flex-col overflow-x-hidden"
+    >
+      <!-- Navbar -->
+      <header
+        class="sticky top-0 z-50 flex items-center justify-between whitespace-nowrap border-b border-solid border-b-[#f0f2f4] dark:border-b-slate-700 bg-white dark:bg-slate-900 px-4 md:px-10 py-3 shadow-sm"
+      >
+        <div class="flex items-center gap-4 md:gap-8">
+          <div class="flex items-center gap-4 text-[#111418] dark:text-white">
+            <div
+              class="size-8 md:size-10 flex items-center justify-center text-primary"
+            >
+              <span class="material-symbols-outlined text-3xl md:text-4xl"
+                >temple_buddhist</span
+              >
+            </div>
+            <h2
+              class="text-[#111418] dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] hidden md:block"
+            >
+              UBND Phường Ngũ Hành Sơn
+            </h2>
+            <h2
+              class="text-[#111418] dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] block md:hidden"
+            >
+              Ngũ Hành Sơn
+            </h2>
+          </div>
+          <nav class="hidden lg:flex items-center gap-6 xl:gap-9">
+            <a
+              class="text-[#111418] dark:text-slate-200 text-sm font-medium leading-normal hover:text-primary transition-colors"
+              href="/Home_NHS/code.html"
+              >Trang chủ</a
+            >
+            <a
+              class="text-[#111418] dark:text-slate-200 text-sm font-medium leading-normal hover:text-primary transition-colors"
+              href="#"
+              >Giới thiệu</a
+            >
+            <a
+              class="text-[#111418] dark:text-slate-200 text-sm font-medium leading-normal hover:text-primary transition-colors"
+              href="/du_lich_NHS/code.html"
+              >Du lịch</a
+            >
+            <a
+              class="text-primary text-sm font-bold leading-normal"
+              href="/thuVienAnhVid_NHS/code.html"
+              >Thư viện</a
+            >
+            <a
+              class="text-[#111418] dark:text-slate-200 text-sm font-medium leading-normal hover:text-primary transition-colors"
+              href="/lienHe_NHS/code.html"
+              >Liên hệ</a
+            >
+          </nav>
+        </div>
+        <div class="flex items-center justify-end gap-4">
+          <!-- Mobile Search Icon (visible only on small screens) -->
+          <button class="lg:hidden text-[#111418] dark:text-white">
+            <span class="material-symbols-outlined">search</span>
+          </button>
+          <!-- Search Bar (Desktop) -->
+          <label class="hidden lg:flex flex-col min-w-40 !h-10 max-w-64">
+            <div class="flex w-full flex-1 items-stretch rounded-lg h-full">
+              <div
+                class="text-[#617589] dark:text-slate-400 flex border-none bg-[#f0f2f4] dark:bg-slate-800 items-center justify-center pl-4 rounded-l-lg border-r-0"
+              >
+                <span class="material-symbols-outlined text-[24px]"
+                  >search</span
+                >
+              </div>
+              <input
+                class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-[#111418] dark:text-white focus:outline-0 focus:ring-0 border-none bg-[#f0f2f4] dark:bg-slate-800 focus:border-none h-full placeholder:text-[#617589] dark:placeholder:text-slate-500 px-4 rounded-l-none border-l-0 pl-2 text-sm font-normal leading-normal"
+                placeholder="Tìm kiếm..."
+                value=""
+              />
+            </div>
+          </label>
+          <div class="flex gap-2">
+            <button
+              class="hidden md:flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary text-white text-sm font-bold leading-normal hover:bg-blue-600 transition-colors"
+            >
+              <span class="truncate">Đăng nhập</span>
+            </button>
+            <button
+              class="flex size-10 md:w-auto md:px-4 cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 bg-[#f0f2f4] dark:bg-slate-800 text-[#111418] dark:text-white text-sm font-bold leading-normal hover:bg-slate-200 dark:hover:bg-slate-700 transition-colors"
+            >
+              <span class="hidden md:inline truncate">VN</span>
+              <span class="md:hidden truncate">VN</span>
+            </button>
+            <button class="lg:hidden text-[#111418] dark:text-white ml-2">
+              <span class="material-symbols-outlined">menu</span>
+            </button>
+          </div>
+        </div>
+      </header>
+      <!-- Main Content Layout -->
+      <div class="layout-container flex h-full grow flex-col">
+        <!-- Hero Section -->
+        <div class="@container w-full">
+          <div
+            class="flex flex-col gap-6 bg-cover bg-center bg-no-repeat min-h-[400px] md:min-h-[480px] items-center justify-center p-4 relative"
+            data-alt="Panoramic view of Marble Mountains with mist"
+            style="
+              background-image: linear-gradient(
+                  rgba(0, 0, 0, 0.3) 0%,
+                  rgba(0, 0, 0, 0.6) 100%
+                ),
+                url('https://lh3.googleusercontent.com/aida-public/AB6AXuCapz7Oh9aIuL0gjPb-727n2rvrbPvChdXA8OpbI1C_fm_98nN49k6EbnM7x8k8fgI3kfBc1ejAsZnBSg0hiQiGW35WMdidwDNhWC_Ehil0lSPAPftSmi23HsnJ77TPw0hSuduvLI4Ta5MNa2FmMYLAO8_341m4AU9Gko5_DH5hFfjPjL1LQ3Z8RW-t2P2apMhqgkLzsDvzeU9QsiLsbnUX_f532GHkyTqE-5-zQy3a37SDHEMT2TYHYYmuxdiBvr9HOQGJCIL8iXQ');
+            "
+          >
+            <div class="flex flex-col gap-3 text-center max-w-[800px] z-10">
+              <h1
+                class="text-white text-3xl md:text-5xl font-black leading-tight tracking-[-0.033em] drop-shadow-lg"
+              >
+                Thư viện Di sản &amp; Du lịch Ngũ Hành Sơn
+              </h1>
+              <h2
+                class="text-white/90 text-sm md:text-lg font-medium leading-relaxed max-w-[600px] mx-auto drop-shadow-md"
+              >
+                Khám phá vẻ đẹp thiên nhiên hùng vĩ, di tích lịch sử lâu đời và
+                nhịp sống kinh tế sôi động qua lăng kính hình ảnh và thước phim
+                chân thực.
+              </h2>
+            </div>
+            <div class="w-full max-w-[600px] mt-4 z-10">
+              <label class="flex flex-col h-12 md:h-14 w-full shadow-lg">
+                <div
+                  class="flex w-full flex-1 items-stretch rounded-lg h-full overflow-hidden"
+                >
+                  <div
+                    class="text-[#617589] flex bg-white items-center justify-center pl-4 pr-2"
+                  >
+                    <span class="material-symbols-outlined">search</span>
+                  </div>
+                  <input
+                    class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden text-[#111418] focus:outline-0 focus:ring-0 border-none bg-white h-full placeholder:text-[#617589] px-2 text-sm md:text-base font-normal leading-normal"
+                    placeholder="Tìm kiếm địa điểm, lễ hội, video..."
+                    value=""
+                  />
+                  <button
+                    class="flex min-w-[100px] cursor-pointer items-center justify-center bg-primary text-white text-sm md:text-base font-bold leading-normal hover:bg-blue-600 transition-colors px-6"
+                  >
+                    <span>Tìm kiếm</span>
+                  </button>
+                </div>
+              </label>
+            </div>
+          </div>
+        </div>
+        <div class="px-4 md:px-10 lg:px-40 flex flex-1 justify-center py-8">
+          <div
+            class="layout-content-container flex flex-col max-w-[1200px] flex-1"
+          >
+            <!-- Chips / Filters -->
+            <div
+              class="flex gap-3 pb-6 flex-wrap border-b border-[#f0f2f4] dark:border-slate-800 mb-6"
+            >
+              <button
+                class="flex h-9 shrink-0 items-center justify-center gap-x-2 rounded-full bg-[#111418] dark:bg-primary text-white pl-5 pr-5 shadow-sm transition-transform active:scale-95"
+              >
+                <p class="text-sm font-medium leading-normal">Tất cả</p>
+              </button>
+              <button
+                class="flex h-9 shrink-0 items-center justify-center gap-x-2 rounded-full bg-[#f0f2f4] dark:bg-slate-800 hover:bg-[#e0e2e4] dark:hover:bg-slate-700 pl-5 pr-5 transition-colors active:scale-95"
+              >
+                <p
+                  class="text-[#111418] dark:text-slate-200 text-sm font-medium leading-normal"
+                >
+                  Cảnh quan thiên nhiên
+                </p>
+              </button>
+              <button
+                class="flex h-9 shrink-0 items-center justify-center gap-x-2 rounded-full bg-[#f0f2f4] dark:bg-slate-800 hover:bg-[#e0e2e4] dark:hover:bg-slate-700 pl-5 pr-5 transition-colors active:scale-95"
+              >
+                <p
+                  class="text-[#111418] dark:text-slate-200 text-sm font-medium leading-normal"
+                >
+                  Di tích lịch sử
+                </p>
+              </button>
+              <button
+                class="flex h-9 shrink-0 items-center justify-center gap-x-2 rounded-full bg-[#f0f2f4] dark:bg-slate-800 hover:bg-[#e0e2e4] dark:hover:bg-slate-700 pl-5 pr-5 transition-colors active:scale-95"
+              >
+                <p
+                  class="text-[#111418] dark:text-slate-200 text-sm font-medium leading-normal"
+                >
+                  Lễ hội văn hóa
+                </p>
+              </button>
+              <button
+                class="flex h-9 shrink-0 items-center justify-center gap-x-2 rounded-full bg-[#f0f2f4] dark:bg-slate-800 hover:bg-[#e0e2e4] dark:hover:bg-slate-700 pl-5 pr-5 transition-colors active:scale-95"
+              >
+                <p
+                  class="text-[#111418] dark:text-slate-200 text-sm font-medium leading-normal"
+                >
+                  Kinh tế &amp; Làng nghề
+                </p>
+              </button>
+              <button
+                class="flex h-9 shrink-0 items-center justify-center gap-x-2 rounded-full bg-[#f0f2f4] dark:bg-slate-800 hover:bg-[#e0e2e4] dark:hover:bg-slate-700 pl-5 pr-5 transition-colors active:scale-95 group"
+              >
+                <span
+                  class="material-symbols-outlined text-[18px] text-[#111418] dark:text-slate-200 group-hover:text-primary"
+                  >play_circle</span
+                >
+                <p
+                  class="text-[#111418] dark:text-slate-200 text-sm font-medium leading-normal"
+                >
+                  Video
+                </p>
+              </button>
+            </div>
+            <!-- Headline -->
+            <div class="flex items-center justify-between px-2 pb-4 pt-2">
+              <h2
+                class="text-[#111418] dark:text-white tracking-tight text-[28px] font-bold leading-tight"
+              >
+                Mới cập nhật
+              </h2>
+              <div class="flex gap-2">
+                <button
+                  class="p-2 rounded-full hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors"
+                >
+                  <span class="material-symbols-outlined text-slate-500"
+                    >grid_view</span
+                  >
+                </button>
+                <button
+                  class="p-2 rounded-full hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors"
+                >
+                  <span class="material-symbols-outlined text-slate-400"
+                    >list</span
+                  >
+                </button>
+              </div>
+            </div>
+            <!-- Image Grid -->
+            <div
+              class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6 p-2"
+            >
+              <!-- Item 1: Photo -->
+              <div class="group flex flex-col gap-3 pb-3 cursor-pointer">
+                <div
+                  class="relative w-full aspect-[4/3] overflow-hidden rounded-xl bg-slate-200 dark:bg-slate-800"
+                >
+                  <div
+                    class="w-full h-full bg-center bg-no-repeat bg-cover transition-transform duration-500 group-hover:scale-105"
+                    data-alt="Huyền Không Cave with sunlight beam"
+                    style="
+                      background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAF8-kYHxzASzbcnBHh_RSoAqX4A9R_QT4-xJ2qt4fwKqIyQOh9ZKmFv6YhLo3mamo_xbmz95zPoNjnJPV8a70yNeMQ_W_JGbDo3OCrEyPaJ2kMC9waaoaae9Nx_8JC2vRbj9yFiWtaB6kf7YiwYKntRfDJdWjTD01u_yE2GO0mc7ShN5lEcyNByXJz3SY01kaXwODdKBBbIArL6dFp7uKjDqg62zMGe254oTXhQInEt_hGjoUS55s65BAi3Q61eX8uszMCa0zOvvA');
+                    "
+                  ></div>
+                  <div
+                    class="absolute inset-0 bg-black/0 group-hover:bg-black/10 transition-colors"
+                  ></div>
+                </div>
+                <div>
+                  <p
+                    class="text-[#111418] dark:text-white text-base font-bold leading-normal group-hover:text-primary transition-colors"
+                  >
+                    Động Huyền Không
+                  </p>
+                  <div class="flex items-center gap-1 mt-1">
+                    <span
+                      class="material-symbols-outlined text-[16px] text-[#617589] dark:text-slate-400"
+                      >temple_buddhist</span
+                    >
+                    <p
+                      class="text-[#617589] dark:text-slate-400 text-sm font-normal leading-normal"
+                    >
+                      Di tích lịch sử
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <!-- Item 2: Video -->
+              <div class="group flex flex-col gap-3 pb-3 cursor-pointer">
+                <div
+                  class="relative w-full aspect-[4/3] overflow-hidden rounded-xl bg-slate-200 dark:bg-slate-800"
+                >
+                  <div
+                    class="w-full h-full bg-center bg-no-repeat bg-cover transition-transform duration-500 group-hover:scale-105"
+                    data-alt="Stone carving artisan working"
+                    style="
+                      background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAQdXW-zK8b6YSj5RnNaLbJ87TeAZRWHFYCUYbmKWxZtjOVQK9pJ10kpsxPlZDCEj1s7KtHSU5F6Fc51XQAMz4L6m7zYePJxK6nmCXuYv8roB-XgQLOBxiezWHOKtiDuKR_0vq9o_81xNarNML1EPVwwZfwwYJLbmF6P0D7pTkbqjA63mK2cbZp1EP7C0Clw_TNYGkbQRXOLla76EdFms5vjIBNE87qRuG9VyhwXmwbqb9Vn4OMQz-ra8h5ztadTQupqtcIP9wfWUM');
+                    "
+                  ></div>
+                  <!-- Play Button Overlay -->
+                  <div
+                    class="absolute inset-0 bg-black/20 flex items-center justify-center"
+                  >
+                    <div
+                      class="bg-white/30 backdrop-blur-sm rounded-full p-3 group-hover:bg-white/50 transition-colors border border-white/50"
+                    >
+                      <span
+                        class="material-symbols-outlined text-white text-[32px] fill-current"
+                        >play_arrow</span
+                      >
+                    </div>
+                  </div>
+                  <div
+                    class="absolute bottom-2 right-2 px-2 py-0.5 bg-black/60 rounded text-xs text-white font-medium"
+                  >
+                    04:20
+                  </div>
+                </div>
+                <div>
+                  <p
+                    class="text-[#111418] dark:text-white text-base font-bold leading-normal group-hover:text-primary transition-colors"
+                  >
+                    Làng đá mỹ nghệ Non Nước
+                  </p>
+                  <div class="flex items-center gap-1 mt-1">
+                    <span
+                      class="material-symbols-outlined text-[16px] text-[#617589] dark:text-slate-400"
+                      >storefront</span
+                    >
+                    <p
+                      class="text-[#617589] dark:text-slate-400 text-sm font-normal leading-normal"
+                    >
+                      Kinh tế &amp; Làng nghề
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <!-- Item 3: Photo -->
+              <div class="group flex flex-col gap-3 pb-3 cursor-pointer">
+                <div
+                  class="relative w-full aspect-[4/3] overflow-hidden rounded-xl bg-slate-200 dark:bg-slate-800"
+                >
+                  <div
+                    class="w-full h-full bg-center bg-no-repeat bg-cover transition-transform duration-500 group-hover:scale-105"
+                    data-alt="Crowd at Quan The Am festival"
+                    style="
+                      background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCZYavOmsttPCZeEu7w0yPddLovwCOvt57-ccBe6dzgnShsXAHuMcSmUcSP2FKwC3zwzbvcCmNjX5XyYox1JLbCI9xlbMK8WkqAU5ReXreLSp_wAZRUDYObteoO_6DDZZgmZHxISvRQQPGNdWLZDpJB-9TPrV48bFErVWYL_yLQyCHlpbdWgKmmbav1NHN0pr2mwzevci5YlJsfh2wupePg13UIpVmZwOcUhFjxHX4QqPqEuwMrdF5AEBhvZGrw_sIGCbI2lMmrkGM');
+                    "
+                  ></div>
+                  <div
+                    class="absolute inset-0 bg-black/0 group-hover:bg-black/10 transition-colors"
+                  ></div>
+                </div>
+                <div>
+                  <p
+                    class="text-[#111418] dark:text-white text-base font-bold leading-normal group-hover:text-primary transition-colors"
+                  >
+                    Lễ hội Quán Thế Âm
+                  </p>
+                  <div class="flex items-center gap-1 mt-1">
+                    <span
+                      class="material-symbols-outlined text-[16px] text-[#617589] dark:text-slate-400"
+                      >festival</span
+                    >
+                    <p
+                      class="text-[#617589] dark:text-slate-400 text-sm font-normal leading-normal"
+                    >
+                      Lễ hội văn hóa
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <!-- Item 4: Photo -->
+              <div class="group flex flex-col gap-3 pb-3 cursor-pointer">
+                <div
+                  class="relative w-full aspect-[4/3] overflow-hidden rounded-xl bg-slate-200 dark:bg-slate-800"
+                >
+                  <div
+                    class="w-full h-full bg-center bg-no-repeat bg-cover transition-transform duration-500 group-hover:scale-105"
+                    data-alt="Non Nuoc Beach coastline"
+                    style="
+                      background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCgFKy9hhTNp5baiXVPIp6eiIBy_Fh5w86N_64Y6NAfwIooh2jc35TyhUhCo9CxwmeVtisiSL5bPSklPtpwTJcPX4QGDweCbfehDRBAubdpim4uEt2l9mLba9_VYcrQel595Vj-sDnQf9vzzmjPYdM2EqomialRpH5KibBin5U8Rr_HUpxI-QCDrN0Cx2PkwpQmTBb63lSkf1f_J79lF7SFlVCcfX0fc1kIFJApS9W1vbyx7qj_J0JEgzKxITvWSW1NnnD7Gn1-tRw');
+                    "
+                  ></div>
+                  <div
+                    class="absolute inset-0 bg-black/0 group-hover:bg-black/10 transition-colors"
+                  ></div>
+                </div>
+                <div>
+                  <p
+                    class="text-[#111418] dark:text-white text-base font-bold leading-normal group-hover:text-primary transition-colors"
+                  >
+                    Bãi biển Non Nước
+                  </p>
+                  <div class="flex items-center gap-1 mt-1">
+                    <span
+                      class="material-symbols-outlined text-[16px] text-[#617589] dark:text-slate-400"
+                      >landscape</span
+                    >
+                    <p
+                      class="text-[#617589] dark:text-slate-400 text-sm font-normal leading-normal"
+                    >
+                      Cảnh quan thiên nhiên
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <!-- Item 5: Photo -->
+              <div class="group flex flex-col gap-3 pb-3 cursor-pointer">
+                <div
+                  class="relative w-full aspect-[4/3] overflow-hidden rounded-xl bg-slate-200 dark:bg-slate-800"
+                >
+                  <div
+                    class="w-full h-full bg-center bg-no-repeat bg-cover transition-transform duration-500 group-hover:scale-105"
+                    data-alt="Tam Thai Pagoda gate"
+                    style="
+                      background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuA3XWsS2KjoOpGmLalaLoINuT2EGsOFR69ErczzeKoS7ohNHAqLVh7pJZSxgQpHQvjriLsUUB8oqn_7kpK1zbE3ZyAfo3DJ9NdeggJbSqNWLagq1K8NWrL0nb7fZRXvomlkp5blmM2FWjDGEYS_deNCy0si0azrjHgfJkQ_zepydYQ6qq1cNX8KMIBhR84drnrmptw2yFdquoehMgWim8u9tRd4elMkPn_6zj0KvF5LMXtKn4VYtB7TVriyVJZwD4wxO3WFsV8W0-w');
+                    "
+                  ></div>
+                  <div
+                    class="absolute inset-0 bg-black/0 group-hover:bg-black/10 transition-colors"
+                  ></div>
+                </div>
+                <div>
+                  <p
+                    class="text-[#111418] dark:text-white text-base font-bold leading-normal group-hover:text-primary transition-colors"
+                  >
+                    Chùa Tam Thai
+                  </p>
+                  <div class="flex items-center gap-1 mt-1">
+                    <span
+                      class="material-symbols-outlined text-[16px] text-[#617589] dark:text-slate-400"
+                      >temple_hindu</span
+                    >
+                    <p
+                      class="text-[#617589] dark:text-slate-400 text-sm font-normal leading-normal"
+                    >
+                      Di tích lịch sử
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <!-- Item 6: Video -->
+              <div class="group flex flex-col gap-3 pb-3 cursor-pointer">
+                <div
+                  class="relative w-full aspect-[4/3] overflow-hidden rounded-xl bg-slate-200 dark:bg-slate-800"
+                >
+                  <div
+                    class="w-full h-full bg-center bg-no-repeat bg-cover transition-transform duration-500 group-hover:scale-105"
+                    data-alt="Workers carving stone statues"
+                    style="
+                      background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuB6Q3922qd0W-Xz0HOz74-3WpCsFRRs722peccc8NNGW7lMonbCxHAwyD0GrrOHsOn2DjT1zYnDPnOphDk-_zULPZEhS8JG70Vd4FuLZ5bXlS0eDPVPDr7t2Koazb-JcNuSUrYM7A-YqLgS6xivwtTr4e0YO0eJ6Mv0Yff4se7zaah1uXEgFDJzWwEsEFEkE9zR5kY8WV6tnnJ9eBBahJpWeY7B76GwA2xnjBbKtHlfYlQ9xuiQSwIQZI3Esy-rcSYxeZajveH5_Z0');
+                    "
+                  ></div>
+                  <!-- Play Button Overlay -->
+                  <div
+                    class="absolute inset-0 bg-black/20 flex items-center justify-center"
+                  >
+                    <div
+                      class="bg-white/30 backdrop-blur-sm rounded-full p-3 group-hover:bg-white/50 transition-colors border border-white/50"
+                    >
+                      <span
+                        class="material-symbols-outlined text-white text-[32px] fill-current"
+                        >play_arrow</span
+                      >
+                    </div>
+                  </div>
+                  <div
+                    class="absolute bottom-2 right-2 px-2 py-0.5 bg-black/60 rounded text-xs text-white font-medium"
+                  >
+                    02:15
+                  </div>
+                </div>
+                <div>
+                  <p
+                    class="text-[#111418] dark:text-white text-base font-bold leading-normal group-hover:text-primary transition-colors"
+                  >
+                    Hoạt động sản xuất đá
+                  </p>
+                  <div class="flex items-center gap-1 mt-1">
+                    <span
+                      class="material-symbols-outlined text-[16px] text-[#617589] dark:text-slate-400"
+                      >work</span
+                    >
+                    <p
+                      class="text-[#617589] dark:text-slate-400 text-sm font-normal leading-normal"
+                    >
+                      Kinh tế địa phương
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <!-- Item 7: Photo -->
+              <div class="group flex flex-col gap-3 pb-3 cursor-pointer">
+                <div
+                  class="relative w-full aspect-[4/3] overflow-hidden rounded-xl bg-slate-200 dark:bg-slate-800"
+                >
+                  <div
+                    class="w-full h-full bg-center bg-no-repeat bg-cover transition-transform duration-500 group-hover:scale-105"
+                    data-alt="View from river peak"
+                    style="
+                      background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDJXY5tHs0KCl_tfruModvyRCnrIQ86zFDIt2pwjDBMSd6I_nEf0-Ez1qWi1aWnLmIsh802ykokBuBSjtO2c1v4cVCCjdb9riz4oCCUmeBIPSiENYCWS7IZkbjFF3WCzSa1D4FV0rSNGmzdDpq4RHJ8n5mvW1U28j0PCdqZ6V0rSsU1PQnGtPjEjpMtg4OXc8ywlFKPyzq0VLFLuqsi-xLLIFTBb4G2Q-RpcsLySK9naYy-5Yaxd1pMEL7_kB7_Avm6k-Kf4rZi0bU');
+                    "
+                  ></div>
+                  <div
+                    class="absolute inset-0 bg-black/0 group-hover:bg-black/10 transition-colors"
+                  ></div>
+                </div>
+                <div>
+                  <p
+                    class="text-[#111418] dark:text-white text-base font-bold leading-normal group-hover:text-primary transition-colors"
+                  >
+                    Toàn cảnh Ngũ Hành Sơn
+                  </p>
+                  <div class="flex items-center gap-1 mt-1">
+                    <span
+                      class="material-symbols-outlined text-[16px] text-[#617589] dark:text-slate-400"
+                      >photo_camera</span
+                    >
+                    <p
+                      class="text-[#617589] dark:text-slate-400 text-sm font-normal leading-normal"
+                    >
+                      Cảnh quan thiên nhiên
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <!-- Item 8: Photo -->
+              <div class="group flex flex-col gap-3 pb-3 cursor-pointer">
+                <div
+                  class="relative w-full aspect-[4/3] overflow-hidden rounded-xl bg-slate-200 dark:bg-slate-800"
+                >
+                  <div
+                    class="w-full h-full bg-center bg-no-repeat bg-cover transition-transform duration-500 group-hover:scale-105"
+                    data-alt="Ancient stairs leading to temple"
+                    style="
+                      background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuC7Nf7V_1dBy1ly8t8J2kL8NWDftlspO18dv1w50LwAQdD6Z98bBX3nY3jAa2FXT95XnevqoFz9ojiXQbSTMJBBusTCFpkFcmhQHgikn_foSmR1eZF4jbThDAaexSHXTxNQT3v1qpUh9rEICcDQpymCC5hdUuLJQ-6_8U5qlILucBPUS2x0NlqEQyJYsAS-jO139xG0RhTgAU6oLT4RAy6tz6_hbd4e89zfAoh69xBNZfvjSNJ_6zuuLOBSAVIyTw83kWKkecKWW4o');
+                    "
+                  ></div>
+                  <div
+                    class="absolute inset-0 bg-black/0 group-hover:bg-black/10 transition-colors"
+                  ></div>
+                </div>
+                <div>
+                  <p
+                    class="text-[#111418] dark:text-white text-base font-bold leading-normal group-hover:text-primary transition-colors"
+                  >
+                    Cổng trời
+                  </p>
+                  <div class="flex items-center gap-1 mt-1">
+                    <span
+                      class="material-symbols-outlined text-[16px] text-[#617589] dark:text-slate-400"
+                      >stairs</span
+                    >
+                    <p
+                      class="text-[#617589] dark:text-slate-400 text-sm font-normal leading-normal"
+                    >
+                      Di tích lịch sử
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- Pagination / Load More -->
+            <div class="flex justify-center py-8">
+              <button
+                class="flex items-center justify-center gap-2 h-12 px-8 rounded-full border border-[#dbe0e6] dark:border-slate-700 bg-white dark:bg-slate-800 hover:bg-slate-50 dark:hover:bg-slate-700 transition-colors text-[#111418] dark:text-white font-bold text-sm"
+              >
+                <span>Xem thêm 24 ảnh</span>
+                <span class="material-symbols-outlined">expand_more</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Footer -->
+      <footer
+        class="bg-white dark:bg-slate-900 border-t border-[#f0f2f4] dark:border-slate-800 pt-12 pb-8 px-4 md:px-10 lg:px-40"
+      >
+        <div
+          class="max-w-[1200px] mx-auto grid grid-cols-1 md:grid-cols-4 gap-8 mb-8"
+        >
+          <div class="col-span-1 md:col-span-2 flex flex-col gap-4">
+            <div class="flex items-center gap-3 text-[#111418] dark:text-white">
+              <div class="size-8 flex items-center justify-center text-primary">
+                <span class="material-symbols-outlined text-3xl"
+                  >temple_buddhist</span
+                >
+              </div>
+              <h3 class="text-xl font-bold">UBND Phường Ngũ Hành Sơn</h3>
+            </div>
+            <p
+              class="text-[#617589] dark:text-slate-400 text-sm leading-relaxed max-w-[400px]"
+            >
+              Cổng thông tin chính thức quảng bá du lịch, văn hóa và phát triển
+              kinh tế địa phương. Gìn giữ di sản, hướng tới tương lai.
+            </p>
+          </div>
+          <div class="flex flex-col gap-3">
+            <h4 class="text-[#111418] dark:text-white font-bold text-base">
+              Liên kết nhanh
+            </h4>
+            <a
+              class="text-[#617589] dark:text-slate-400 text-sm hover:text-primary transition-colors"
+              href="#"
+              >Trang chủ</a
+            >
+            <a
+              class="text-[#617589] dark:text-slate-400 text-sm hover:text-primary transition-colors"
+              href="#"
+              >Giới thiệu</a
+            >
+            <a
+              class="text-[#617589] dark:text-slate-400 text-sm hover:text-primary transition-colors"
+              href="#"
+              >Du lịch &amp; Di sản</a
+            >
+            <a
+              class="text-[#617589] dark:text-slate-400 text-sm hover:text-primary transition-colors"
+              href="#"
+              >Thư viện</a
+            >
+          </div>
+          <div class="flex flex-col gap-3">
+            <h4 class="text-[#111418] dark:text-white font-bold text-base">
+              Liên hệ
+            </h4>
+            <div
+              class="flex items-center gap-2 text-[#617589] dark:text-slate-400 text-sm"
+            >
+              <span class="material-symbols-outlined text-[18px]"
+                >location_on</span
+              >
+              <span>Ngũ Hành Sơn, Đà Nẵng</span>
+            </div>
+            <div
+              class="flex items-center gap-2 text-[#617589] dark:text-slate-400 text-sm"
+            >
+              <span class="material-symbols-outlined text-[18px]">call</span>
+              <span>(0236) 3847 326</span>
+            </div>
+            <div
+              class="flex items-center gap-2 text-[#617589] dark:text-slate-400 text-sm"
+            >
+              <span class="material-symbols-outlined text-[18px]">mail</span>
+              <span>lienhe@nguhanhson.gov.vn</span>
+            </div>
+          </div>
+        </div>
+        <div
+          class="max-w-[1200px] mx-auto border-t border-[#f0f2f4] dark:border-slate-800 pt-8 flex flex-col md:flex-row justify-between items-center gap-4"
+        >
+          <p class="text-[#9aaebf] dark:text-slate-500 text-sm">
+            © 2023 UBND Phường Ngũ Hành Sơn. All rights reserved.
+          </p>
+          <div class="flex gap-4">
+            <a
+              class="text-[#9aaebf] dark:text-slate-500 hover:text-primary"
+              href="#"
+              ><span class="material-symbols-outlined">public</span></a
+            >
+            <a
+              class="text-[#9aaebf] dark:text-slate-500 hover:text-primary"
+              href="#"
+              ><span class="material-symbols-outlined">share</span></a
+            >
+          </div>
+        </div>
+      </footer>
+    </div>
+  </body>
+</html>

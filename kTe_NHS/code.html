@@ -1,0 +1,988 @@
+<!DOCTYPE html>
+
+<html class="light" lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Kinh tế Ngũ Hành Sơn - Phát triển &amp; Hội nhập</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@300;400;500;600;700;800;900&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      rel="stylesheet"
+    />
+    <script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#047857", // Emerald Green for growth/nature
+              "primary-dark": "#065f46",
+              accent: "#d97706", // Gold/Bronze for prosperity
+              "background-light": "#f8fafc",
+              "background-dark": "#0f172a",
+              "stone-light": "#e2e8f0", // Marble-ish grey
+            },
+            fontFamily: {
+              display: ["Public Sans", "sans-serif"],
+            },
+            borderRadius: {
+              DEFAULT: "0.375rem",
+              lg: "0.5rem",
+              xl: "1rem",
+              full: "9999px",
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      .material-symbols-outlined {
+        font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24;
+      }
+    </style>
+  </head>
+  <body
+    class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 font-display transition-colors duration-200"
+  >
+    <!-- Top Navigation -->
+    <header
+      class="sticky top-0 z-50 w-full border-b border-slate-200 dark:border-slate-800 bg-white/95 dark:bg-background-dark/95 backdrop-blur-sm"
+    >
+      <div class="container mx-auto px-4 lg:px-8">
+        <div class="flex h-16 items-center justify-between">
+          <div class="flex items-center gap-2">
+            <div
+              class="flex h-10 w-10 items-center justify-center rounded-lg bg-primary text-white"
+            >
+              <span class="material-symbols-outlined text-2xl"
+                >account_balance</span
+              >
+            </div>
+            <div>
+              <h1
+                class="text-lg font-bold leading-tight tracking-tight text-slate-900 dark:text-white"
+              >
+                UBND Phường<br />Ngũ Hành Sơn
+              </h1>
+            </div>
+          </div>
+          <nav class="hidden md:flex items-center gap-8">
+            <a
+              class="text-sm font-medium hover:text-primary dark:hover:text-primary-400 transition-colors"
+              href="/Home_NHS/code.html"
+              >Trang chủ</a
+            >
+            <a
+              class="text-sm font-medium hover:text-primary dark:hover:text-primary-400 transition-colors"
+              href="/du_lich_NHS/code.html"
+              >Du lịch</a
+            >
+            <a
+              class="text-sm font-medium hover:text-primary dark:hover:text-primary-400 transition-colors"
+              href="/VH_NHS/code.html"
+              >Văn hóa</a
+            >
+            <a
+              class="text-sm font-bold text-primary dark:text-primary-400"
+              href="/kTe_NHS/code.html"
+              >Kinh tế</a
+            >
+            <a
+              class="text-sm font-medium hover:text-primary dark:hover:text-primary-400 transition-colors"
+              href="/lienHe_NHS/code.html"
+              >Liên hệ</a
+            >
+          </nav>
+          <div class="flex items-center gap-4">
+            <div class="hidden sm:flex relative">
+              <span
+                class="absolute left-3 top-1/2 -translate-y-1/2 text-slate-400"
+              >
+                <span class="material-symbols-outlined text-lg">search</span>
+              </span>
+              <input
+                class="h-10 w-48 rounded-full border-none bg-slate-100 dark:bg-slate-800 pl-10 pr-4 text-sm focus:ring-2 focus:ring-primary dark:focus:ring-primary-400"
+                placeholder="Tìm kiếm..."
+                type="text"
+              />
+            </div>
+            <button
+              class="rounded-full bg-primary px-5 py-2 text-sm font-bold text-white hover:bg-primary-dark transition-colors shadow-lg shadow-primary/30"
+            >
+              Đăng nhập
+            </button>
+          </div>
+        </div>
+      </div>
+    </header>
+    <main class="flex-1">
+      <!-- Hero Section -->
+      <section
+        class="relative flex min-h-[600px] items-center justify-center overflow-hidden"
+      >
+        <!-- Background Image with Overlay -->
+        <div class="absolute inset-0 z-0">
+          <img
+            alt="Toàn cảnh Ngũ Hành Sơn nhìn từ trên cao với núi non và thành phố hiện đại"
+            class="h-full w-full object-cover"
+            src="https://lh3.googleusercontent.com/aida-public/AB6AXuD-IzPyJ_9QepJA0D0M2BpkWJy1HpoUseFb2aNKHNwdrFhzn2BTZpmS8D0xRhRli69K9eH3l0e1FrzxTUWE1GYC6oeVsNSS2xHNLKmFKLRfT7i1_LF0avG8nB0cfVxUvG55uFD6Q_iWljkmi85lJV3O82-y9MDKDYbUpg6AxeMioPr7BMyW6eU8io5R2UN3QlNoyCsSXEp_URvXeHEcERQQjtQigxGFcTbXpxkIdKZXBTzoA7xg_KeFjrO-hsMfeWRzdcM768GohHY"
+          />
+          <div
+            class="absolute inset-0 bg-gradient-to-r from-slate-900/90 to-slate-900/40"
+          ></div>
+        </div>
+        <div class="container relative z-10 mx-auto px-4 lg:px-8">
+          <div class="max-w-3xl space-y-6 animate-fade-in-up">
+            <div
+              class="inline-flex items-center gap-2 rounded-full bg-white/10 px-3 py-1 text-sm font-medium text-white backdrop-blur-md border border-white/20"
+            >
+              <span class="material-symbols-outlined text-sm text-accent"
+                >trending_up</span
+              >
+              <span>Điểm đến đầu tư chiến lược 2024</span>
+            </div>
+            <h1
+              class="text-4xl font-extrabold leading-tight tracking-tight text-white md:text-5xl lg:text-6xl"
+            >
+              Kinh tế Ngũ Hành Sơn:<br />
+              <span
+                class="text-transparent bg-clip-text bg-gradient-to-r from-emerald-400 to-teal-200"
+                >Di sản &amp; Đột phá</span
+              >
+            </h1>
+            <p
+              class="text-lg text-slate-200 md:text-xl font-light max-w-2xl leading-relaxed"
+            >
+              Hội tụ tinh hoa truyền thống từ Làng đá Non Nước, kết hợp cùng sức
+              bật mạnh mẽ của du lịch và dịch vụ hiện đại. Khám phá cơ hội đầu
+              tư bền vững tại vùng đất địa linh nhân kiệt.
+            </p>
+            <div class="flex flex-wrap gap-4 pt-4">
+              <button
+                class="inline-flex items-center gap-2 rounded-lg bg-accent hover:bg-amber-600 text-white px-6 py-3.5 text-base font-bold shadow-lg shadow-accent/20 transition-all hover:-translate-y-1"
+              >
+                <span class="material-symbols-outlined">business_center</span>
+                Xem cơ hội đầu tư
+              </button>
+              <button
+                class="inline-flex items-center gap-2 rounded-lg bg-white/10 hover:bg-white/20 text-white px-6 py-3.5 text-base font-bold backdrop-blur-sm border border-white/30 transition-all hover:-translate-y-1"
+              >
+                <span class="material-symbols-outlined">storefront</span>
+                Sản phẩm địa phương
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Stats Section -->
+      <section class="py-12 -mt-16 relative z-20 px-4">
+        <div class="container mx-auto">
+          <div class="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
+            <!-- Stat Card 1 -->
+            <div
+              class="group rounded-xl bg-white dark:bg-slate-800 p-6 shadow-xl border border-slate-100 dark:border-slate-700 transition-all hover:border-primary/50"
+            >
+              <div class="flex items-start justify-between">
+                <div
+                  class="flex h-12 w-12 items-center justify-center rounded-lg bg-emerald-100 dark:bg-emerald-900/30 text-emerald-600 dark:text-emerald-400 group-hover:bg-primary group-hover:text-white transition-colors"
+                >
+                  <span class="material-symbols-outlined">domain</span>
+                </div>
+                <span
+                  class="inline-flex items-center rounded-full bg-emerald-50 px-2.5 py-0.5 text-xs font-medium text-emerald-700 dark:bg-emerald-900/50 dark:text-emerald-400"
+                >
+                  <span class="material-symbols-outlined mr-1 text-[14px]"
+                    >arrow_upward</span
+                  >
+                  +5%
+                </span>
+              </div>
+              <div class="mt-4">
+                <p
+                  class="text-sm font-medium text-slate-500 dark:text-slate-400"
+                >
+                  Doanh nghiệp hoạt động
+                </p>
+                <h3
+                  class="mt-1 text-3xl font-bold text-slate-900 dark:text-white"
+                >
+                  1,200+
+                </h3>
+              </div>
+            </div>
+            <!-- Stat Card 2 -->
+            <div
+              class="group rounded-xl bg-white dark:bg-slate-800 p-6 shadow-xl border border-slate-100 dark:border-slate-700 transition-all hover:border-primary/50"
+            >
+              <div class="flex items-start justify-between">
+                <div
+                  class="flex h-12 w-12 items-center justify-center rounded-lg bg-blue-100 dark:bg-blue-900/30 text-blue-600 dark:text-blue-400 group-hover:bg-blue-600 group-hover:text-white transition-colors"
+                >
+                  <span class="material-symbols-outlined">handshake</span>
+                </div>
+                <span
+                  class="inline-flex items-center rounded-full bg-blue-50 px-2.5 py-0.5 text-xs font-medium text-blue-700 dark:bg-blue-900/50 dark:text-blue-400"
+                >
+                  <span class="material-symbols-outlined mr-1 text-[14px]"
+                    >arrow_upward</span
+                  >
+                  +2%
+                </span>
+              </div>
+              <div class="mt-4">
+                <p
+                  class="text-sm font-medium text-slate-500 dark:text-slate-400"
+                >
+                  Dự án đầu tư mới
+                </p>
+                <h3
+                  class="mt-1 text-3xl font-bold text-slate-900 dark:text-white"
+                >
+                  35+
+                </h3>
+              </div>
+            </div>
+            <!-- Stat Card 3 -->
+            <div
+              class="group rounded-xl bg-white dark:bg-slate-800 p-6 shadow-xl border border-slate-100 dark:border-slate-700 transition-all hover:border-primary/50"
+            >
+              <div class="flex items-start justify-between">
+                <div
+                  class="flex h-12 w-12 items-center justify-center rounded-lg bg-amber-100 dark:bg-amber-900/30 text-amber-600 dark:text-amber-400 group-hover:bg-accent group-hover:text-white transition-colors"
+                >
+                  <span class="material-symbols-outlined">bar_chart</span>
+                </div>
+                <span
+                  class="inline-flex items-center rounded-full bg-emerald-50 px-2.5 py-0.5 text-xs font-medium text-emerald-700 dark:bg-emerald-900/50 dark:text-emerald-400"
+                >
+                  <span class="material-symbols-outlined mr-1 text-[14px]"
+                    >arrow_upward</span
+                  >
+                  +1.5%
+                </span>
+              </div>
+              <div class="mt-4">
+                <p
+                  class="text-sm font-medium text-slate-500 dark:text-slate-400"
+                >
+                  Tăng trưởng năm
+                </p>
+                <h3
+                  class="mt-1 text-3xl font-bold text-slate-900 dark:text-white"
+                >
+                  12.5%
+                </h3>
+              </div>
+            </div>
+            <!-- Stat Card 4 -->
+            <div
+              class="group rounded-xl bg-white dark:bg-slate-800 p-6 shadow-xl border border-slate-100 dark:border-slate-700 transition-all hover:border-primary/50"
+            >
+              <div class="flex items-start justify-between">
+                <div
+                  class="flex h-12 w-12 items-center justify-center rounded-lg bg-purple-100 dark:bg-purple-900/30 text-purple-600 dark:text-purple-400 group-hover:bg-purple-600 group-hover:text-white transition-colors"
+                >
+                  <span class="material-symbols-outlined">groups</span>
+                </div>
+                <span
+                  class="inline-flex items-center rounded-full bg-emerald-50 px-2.5 py-0.5 text-xs font-medium text-emerald-700 dark:bg-emerald-900/50 dark:text-emerald-400"
+                >
+                  <span class="material-symbols-outlined mr-1 text-[14px]"
+                    >arrow_upward</span
+                  >
+                  +10%
+                </span>
+              </div>
+              <div class="mt-4">
+                <p
+                  class="text-sm font-medium text-slate-500 dark:text-slate-400"
+                >
+                  Lượt khách du lịch
+                </p>
+                <h3
+                  class="mt-1 text-3xl font-bold text-slate-900 dark:text-white"
+                >
+                  2.5M
+                </h3>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Product Showcase Section -->
+      <section class="py-16 lg:py-24 bg-white dark:bg-slate-900">
+        <div class="container mx-auto px-4 lg:px-8">
+          <div
+            class="flex flex-col md:flex-row md:items-end justify-between mb-10 gap-4"
+          >
+            <div>
+              <h2
+                class="text-3xl md:text-4xl font-bold text-slate-900 dark:text-white tracking-tight"
+              >
+                Sản phẩm Đặc trưng
+              </h2>
+              <p class="mt-2 text-slate-500 dark:text-slate-400 max-w-2xl">
+                Khám phá những sản phẩm thủ công tinh xảo từ làng nghề truyền
+                thống và ẩm thực độc đáo của vùng đất Ngũ Hành Sơn.
+              </p>
+            </div>
+            <a
+              class="inline-flex items-center gap-1 font-semibold text-primary hover:text-primary-dark dark:text-emerald-400 dark:hover:text-emerald-300 transition-colors"
+              href="#"
+            >
+              Xem tất cả sản phẩm
+              <span class="material-symbols-outlined">arrow_forward</span>
+            </a>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <!-- Product Card 1 -->
+            <div
+              class="group flex flex-col overflow-hidden rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-800 hover:shadow-2xl transition-all duration-300"
+            >
+              <div class="relative aspect-[4/3] overflow-hidden">
+                <div
+                  class="absolute inset-0 bg-black/10 group-hover:bg-black/0 transition-colors z-10"
+                ></div>
+                <img
+                  alt="Tượng đá cẩm thạch trắng được chạm khắc tinh xảo hình Phật Bà Quan Âm"
+                  class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-110"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuAaTsrndOHOa3Mb5pAF8X-o6y7CW5j9PjWmWuCAGII81VOMTxBw58yiNlYp50F7LGqTvpB4ipJZ_p-EnsJxgt-MrKL_TsV3jMe7vn97sprtD0K9DyAEWtL0WHfoq9E-4RBuJAWkJ4FFbjZHIHErj8pxo-BtNt4r2rWZ-6NgCBoKXpq1qVczG5IzGd74qI-aBUpxt8FpRDg3_Xlsysvd_a5LsY27HswJSgn0r1ehiY4kBk4yPM2ZmqtQakPT7bE97ESTQ2oUfPW2Fmo"
+                />
+                <div class="absolute top-4 right-4 z-20">
+                  <span
+                    class="bg-white/90 backdrop-blur text-slate-900 text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider"
+                    >Thủ công mỹ nghệ</span
+                  >
+                </div>
+              </div>
+              <div class="flex flex-1 flex-col p-6">
+                <h3
+                  class="text-xl font-bold text-slate-900 dark:text-white mb-2"
+                >
+                  Đá Mỹ Nghệ Non Nước
+                </h3>
+                <p
+                  class="text-sm text-slate-500 dark:text-slate-400 mb-4 line-clamp-2"
+                >
+                  Sản phẩm điêu khắc tinh xảo từ làng nghề 400 năm tuổi, mang
+                  đậm giá trị văn hóa và tâm linh.
+                </p>
+                <div
+                  class="mt-auto pt-4 border-t border-slate-100 dark:border-slate-700 flex items-center justify-between"
+                >
+                  <div class="flex items-center gap-2">
+                    <span
+                      class="material-symbols-outlined text-slate-400 text-sm"
+                      >store</span
+                    >
+                    <span
+                      class="text-xs font-medium text-slate-600 dark:text-slate-300"
+                      >HTX Non Nước</span
+                    >
+                  </div>
+                  <button
+                    class="text-primary hover:text-primary-dark dark:text-emerald-400 dark:hover:text-emerald-300 font-medium text-sm"
+                  >
+                    Liên hệ
+                  </button>
+                </div>
+              </div>
+            </div>
+            <!-- Product Card 2 -->
+            <div
+              class="group flex flex-col overflow-hidden rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-800 hover:shadow-2xl transition-all duration-300"
+            >
+              <div class="relative aspect-[4/3] overflow-hidden">
+                <div
+                  class="absolute inset-0 bg-black/10 group-hover:bg-black/0 transition-colors z-10"
+                ></div>
+                <img
+                  alt="Bát Mỳ Quảng đặc sản với tôm thịt và rau sống tươi ngon"
+                  class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-110"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuDaiIYPt6IdrPgnlbRWyYEea7py5nDA4X6fZHdcmE_9nQ4n1umVbccEkxTeVILSjVmYbh9JM5tnd7NjMF_J5Zuu6USBPo31Ujx-EY_owERYoghh8BncQuAlN0QVSpgJKcOsrB6RC2e1clL-RbZl_DDM4hQJYvle_S0XZZyc7fic0a5ti8pqIwMpgwuQA_CWA_NB4ZssaXiUA1E1B3h_-n8XZqc1GiHSASMLihl5b1pTQiBrX8uxZ_5OFRy-ntrphwI1QCvNJSddquk"
+                />
+                <div class="absolute top-4 right-4 z-20">
+                  <span
+                    class="bg-white/90 backdrop-blur text-slate-900 text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider"
+                    >Ẩm thực</span
+                  >
+                </div>
+              </div>
+              <div class="flex flex-1 flex-col p-6">
+                <h3
+                  class="text-xl font-bold text-slate-900 dark:text-white mb-2"
+                >
+                  Ẩm thực Đặc sản
+                </h3>
+                <p
+                  class="text-sm text-slate-500 dark:text-slate-400 mb-4 line-clamp-2"
+                >
+                  Mỳ Quảng, Bánh tráng cuốn thịt heo và các loại hải sản tươi
+                  sống từ vùng biển địa phương.
+                </p>
+                <div
+                  class="mt-auto pt-4 border-t border-slate-100 dark:border-slate-700 flex items-center justify-between"
+                >
+                  <div class="flex items-center gap-2">
+                    <span
+                      class="material-symbols-outlined text-slate-400 text-sm"
+                      >restaurant</span
+                    >
+                    <span
+                      class="text-xs font-medium text-slate-600 dark:text-slate-300"
+                      >Khu Ẩm thực</span
+                    >
+                  </div>
+                  <button
+                    class="text-primary hover:text-primary-dark dark:text-emerald-400 dark:hover:text-emerald-300 font-medium text-sm"
+                  >
+                    Xem menu
+                  </button>
+                </div>
+              </div>
+            </div>
+            <!-- Product Card 3 -->
+            <div
+              class="group flex flex-col overflow-hidden rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-800 hover:shadow-2xl transition-all duration-300"
+            >
+              <div class="relative aspect-[4/3] overflow-hidden">
+                <div
+                  class="absolute inset-0 bg-black/10 group-hover:bg-black/0 transition-colors z-10"
+                ></div>
+                <img
+                  alt="Các món quà lưu niệm thủ công nhỏ xinh được bày bán"
+                  class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-110"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuBddTIcFp32KfyutMItQw9ck8_-FP9kJNwroLUxypjiX43q6v2WEv9kJN_h_Re_kbY4krfGQjNKtizyi13mAEIcl4nfPIxGoxBjOjNCtjZ5v9a-bQkfAW9S7qMDMC99k10w_ctfiV3akT1SZwEQsThFYCetP_ix7QfpwUF1v8wnz80JijQWmD1WPw58O5Bzo47FY70BsYv7Z1nX_G7qwB9tIatmaQwcnECf3DkuEkNrLR7BSgLq9Ds0tz_G0KWqxjKJokK8mfNbGyg"
+                />
+                <div class="absolute top-4 right-4 z-20">
+                  <span
+                    class="bg-white/90 backdrop-blur text-slate-900 text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider"
+                    >Quà lưu niệm</span
+                  >
+                </div>
+              </div>
+              <div class="flex flex-1 flex-col p-6">
+                <h3
+                  class="text-xl font-bold text-slate-900 dark:text-white mb-2"
+                >
+                  Quà lưu niệm thủ công
+                </h3>
+                <p
+                  class="text-sm text-slate-500 dark:text-slate-400 mb-4 line-clamp-2"
+                >
+                  Các sản phẩm thủ công mỹ nghệ độc đáo, nhỏ gọn thích hợp làm
+                  quà tặng cho du khách.
+                </p>
+                <div
+                  class="mt-auto pt-4 border-t border-slate-100 dark:border-slate-700 flex items-center justify-between"
+                >
+                  <div class="flex items-center gap-2">
+                    <span
+                      class="material-symbols-outlined text-slate-400 text-sm"
+                      >local_mall</span
+                    >
+                    <span
+                      class="text-xs font-medium text-slate-600 dark:text-slate-300"
+                      >Chợ Đêm</span
+                    >
+                  </div>
+                  <button
+                    class="text-primary hover:text-primary-dark dark:text-emerald-400 dark:hover:text-emerald-300 font-medium text-sm"
+                  >
+                    Tìm hiểu
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Investment & Data Section -->
+      <section class="py-16 lg:py-24 bg-stone-light/30 dark:bg-slate-900/50">
+        <div class="container mx-auto px-4 lg:px-8">
+          <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+            <div>
+              <span
+                class="text-primary dark:text-emerald-400 font-bold tracking-wider uppercase text-sm mb-2 block"
+                >Dữ liệu kinh tế</span
+              >
+              <h2
+                class="text-3xl md:text-4xl font-bold text-slate-900 dark:text-white mb-6"
+              >
+                Môi trường đầu tư hấp dẫn &amp; Minh bạch
+              </h2>
+              <div class="space-y-6">
+                <div class="flex gap-4">
+                  <div class="flex-shrink-0 mt-1">
+                    <div
+                      class="flex h-10 w-10 items-center justify-center rounded-full bg-primary/10 text-primary dark:text-emerald-400"
+                    >
+                      <span class="material-symbols-outlined">verified</span>
+                    </div>
+                  </div>
+                  <div>
+                    <h4
+                      class="text-lg font-bold text-slate-900 dark:text-white"
+                    >
+                      Chính sách ưu đãi
+                    </h4>
+                    <p class="text-slate-600 dark:text-slate-400 mt-1">
+                      Hỗ trợ thuế và thủ tục hành chính nhanh gọn cho các doanh
+                      nghiệp khởi nghiệp và đầu tư vào lĩnh vực du lịch, văn
+                      hóa.
+                    </p>
+                  </div>
+                </div>
+                <div class="flex gap-4">
+                  <div class="flex-shrink-0 mt-1">
+                    <div
+                      class="flex h-10 w-10 items-center justify-center rounded-full bg-primary/10 text-primary dark:text-emerald-400"
+                    >
+                      <span class="material-symbols-outlined">map</span>
+                    </div>
+                  </div>
+                  <div>
+                    <h4
+                      class="text-lg font-bold text-slate-900 dark:text-white"
+                    >
+                      Hạ tầng đồng bộ
+                    </h4>
+                    <p class="text-slate-600 dark:text-slate-400 mt-1">
+                      Kết nối giao thông thuận tiện với trung tâm Đà Nẵng và Hội
+                      An. Hệ thống điện, nước, viễn thông đạt chuẩn quốc tế.
+                    </p>
+                  </div>
+                </div>
+                <div class="flex gap-4">
+                  <div class="flex-shrink-0 mt-1">
+                    <div
+                      class="flex h-10 w-10 items-center justify-center rounded-full bg-primary/10 text-primary dark:text-emerald-400"
+                    >
+                      <span class="material-symbols-outlined">trending_up</span>
+                    </div>
+                  </div>
+                  <div>
+                    <h4
+                      class="text-lg font-bold text-slate-900 dark:text-white"
+                    >
+                      Tiềm năng tăng trưởng
+                    </h4>
+                    <p class="text-slate-600 dark:text-slate-400 mt-1">
+                      Dự báo tăng trưởng du lịch đạt 15%/năm trong giai đoạn
+                      2024-2030, mở ra cơ hội lớn cho dịch vụ lưu trú và giải
+                      trí.
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <div class="mt-8">
+                <button
+                  class="inline-flex items-center justify-center rounded-lg bg-slate-900 dark:bg-white text-white dark:text-slate-900 px-6 py-3 text-sm font-bold hover:opacity-90 transition-opacity"
+                >
+                  <span class="material-symbols-outlined mr-2">download</span>
+                  Tải xuống báo cáo đầu tư 2024
+                </button>
+              </div>
+            </div>
+            <div
+              class="relative rounded-2xl overflow-hidden shadow-2xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700"
+            >
+              <!-- Simulated Dashboard Graphic -->
+              <div
+                class="p-6 bg-slate-50 dark:bg-slate-900/50 border-b border-slate-100 dark:border-slate-700 flex justify-between items-center"
+              >
+                <h3 class="font-bold text-slate-800 dark:text-white">
+                  Cơ cấu kinh tế 2023
+                </h3>
+                <span class="material-symbols-outlined text-slate-400"
+                  >more_horiz</span
+                >
+              </div>
+              <div class="p-8 grid gap-8">
+                <!-- Chart Bar Item -->
+                <div class="space-y-2">
+                  <div class="flex justify-between text-sm font-medium">
+                    <span class="text-slate-600 dark:text-slate-300"
+                      >Du lịch &amp; Dịch vụ</span
+                    >
+                    <span class="text-primary dark:text-emerald-400">65%</span>
+                  </div>
+                  <div
+                    class="h-3 w-full rounded-full bg-slate-100 dark:bg-slate-700 overflow-hidden"
+                  >
+                    <div
+                      class="h-full rounded-full bg-primary"
+                      style="width: 65%"
+                    ></div>
+                  </div>
+                </div>
+                <!-- Chart Bar Item -->
+                <div class="space-y-2">
+                  <div class="flex justify-between text-sm font-medium">
+                    <span class="text-slate-600 dark:text-slate-300"
+                      >Tiểu thủ công nghiệp (Đá mỹ nghệ)</span
+                    >
+                    <span class="text-accent">25%</span>
+                  </div>
+                  <div
+                    class="h-3 w-full rounded-full bg-slate-100 dark:bg-slate-700 overflow-hidden"
+                  >
+                    <div
+                      class="h-full rounded-full bg-accent"
+                      style="width: 25%"
+                    ></div>
+                  </div>
+                </div>
+                <!-- Chart Bar Item -->
+                <div class="space-y-2">
+                  <div class="flex justify-between text-sm font-medium">
+                    <span class="text-slate-600 dark:text-slate-300"
+                      >Thương mại</span
+                    >
+                    <span class="text-blue-500">10%</span>
+                  </div>
+                  <div
+                    class="h-3 w-full rounded-full bg-slate-100 dark:bg-slate-700 overflow-hidden"
+                  >
+                    <div
+                      class="h-full rounded-full bg-blue-500"
+                      style="width: 10%"
+                    ></div>
+                  </div>
+                </div>
+              </div>
+              <div class="px-8 pb-8 pt-4">
+                <div
+                  class="p-4 bg-primary/5 dark:bg-emerald-900/20 rounded-lg border border-primary/10 flex gap-4 items-center"
+                >
+                  <span class="material-symbols-outlined text-primary text-3xl"
+                    >pie_chart</span
+                  >
+                  <div>
+                    <p class="text-sm text-slate-500 dark:text-slate-400">
+                      Tổng GRDP ước đạt
+                    </p>
+                    <p class="text-xl font-bold text-slate-900 dark:text-white">
+                      5.800 Tỷ VNĐ
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Success Stories (Testimonials) -->
+      <section class="py-16 lg:py-24 bg-white dark:bg-slate-900">
+        <div class="container mx-auto px-4 lg:px-8">
+          <div class="text-center max-w-3xl mx-auto mb-16">
+            <span class="text-accent font-bold tracking-wider uppercase text-sm"
+              >Câu chuyện thành công</span
+            >
+            <h2
+              class="mt-2 text-3xl md:text-4xl font-bold text-slate-900 dark:text-white"
+            >
+              Doanh nghiệp tiêu biểu
+            </h2>
+            <p class="mt-4 text-slate-500 dark:text-slate-400">
+              Những người con của Ngũ Hành Sơn và các nhà đầu tư đã cùng nhau
+              xây dựng nên sự thịnh vượng của vùng đất này.
+            </p>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <!-- Testimonial 1 -->
+            <div class="bg-slate-50 dark:bg-slate-800 p-8 rounded-2xl relative">
+              <span
+                class="material-symbols-outlined absolute top-6 right-6 text-6xl text-slate-200 dark:text-slate-700 -z-0"
+                >format_quote</span
+              >
+              <div class="relative z-10">
+                <div class="flex items-center gap-4 mb-6">
+                  <img
+                    alt="Chân dung ông Nguyễn Văn A"
+                    class="w-14 h-14 rounded-full object-cover border-2 border-primary"
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuDtQehH_1C0nVWgf0AmQe6J0c28JfLSUj3KatE55lZaP6Z1PI-2ECQWj3tB-8BZCapqwiFShK0Ki7m1ixOv4oG3EhVlxQRMd8WX7xpm4SQ0Px7jY0MIPc91YhmURNUhgF5ZwweXMxDv_Bb-G38nJrCyy70vF-1KvvU8SidDbfne7QjxkAnWH6Ax-PoTPfgjDXOarze54kUpFmsuT2dAecLfe315HDPDUqN1D_7iKdJYIGAtL89Ii-jgmRLQHVSyiu7YO7MYZPu5jQI"
+                  />
+                  <div>
+                    <h4 class="font-bold text-slate-900 dark:text-white">
+                      Nguyễn Văn A
+                    </h4>
+                    <p class="text-sm text-slate-500 dark:text-slate-400">
+                      Giám đốc Xưởng đá Hùng Vương
+                    </p>
+                  </div>
+                </div>
+                <p class="text-slate-600 dark:text-slate-300 italic">
+                  "Sự hỗ trợ từ chính quyền địa phương trong việc quảng bá làng
+                  nghề đá Non Nước đã giúp chúng tôi tiếp cận được nhiều khách
+                  hàng quốc tế hơn bao giờ hết."
+                </p>
+              </div>
+            </div>
+            <!-- Testimonial 2 -->
+            <div class="bg-slate-50 dark:bg-slate-800 p-8 rounded-2xl relative">
+              <span
+                class="material-symbols-outlined absolute top-6 right-6 text-6xl text-slate-200 dark:text-slate-700 -z-0"
+                >format_quote</span
+              >
+              <div class="relative z-10">
+                <div class="flex items-center gap-4 mb-6">
+                  <img
+                    alt="Chân dung bà Trần Thị B"
+                    class="w-14 h-14 rounded-full object-cover border-2 border-primary"
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuBE7LT6gmAvExKHt8F7PUP80DOWPqPBLjACwQE8-Mx-MoOI0RkozXcHE5JnnllN61RBlRH4ZRVjydIo7MXigrx-HzU8LXHlvEDq5-9XRPbWwEul6xfVeTF04fa_P6MBZUE9TLoMTgSNc7pka0v8VjJPTCDK8Psx1elpNVxWZ6ostTsMIvKpyFQEZ5izJRqTB_9a76IW2Bd8HVeUlbhKZ9Rybvh7B6-OLfUuWOAlSQvjwwbdnG3xptXPP5Y4_Zg7AdhuaSD8ONId6mU"
+                  />
+                  <div>
+                    <h4 class="font-bold text-slate-900 dark:text-white">
+                      Trần Thị B
+                    </h4>
+                    <p class="text-sm text-slate-500 dark:text-slate-400">
+                      CEO Resort Biển Ngọc
+                    </p>
+                  </div>
+                </div>
+                <p class="text-slate-600 dark:text-slate-300 italic">
+                  "Ngũ Hành Sơn không chỉ có cảnh đẹp mà còn có môi trường kinh
+                  doanh rất cởi mở. Chúng tôi đã mở rộng quy mô gấp đôi chỉ sau
+                  3 năm hoạt động tại đây."
+                </p>
+              </div>
+            </div>
+            <!-- Testimonial 3 -->
+            <div class="bg-slate-50 dark:bg-slate-800 p-8 rounded-2xl relative">
+              <span
+                class="material-symbols-outlined absolute top-6 right-6 text-6xl text-slate-200 dark:text-slate-700 -z-0"
+                >format_quote</span
+              >
+              <div class="relative z-10">
+                <div class="flex items-center gap-4 mb-6">
+                  <img
+                    alt="Chân dung ông Lê Quốc C"
+                    class="w-14 h-14 rounded-full object-cover border-2 border-primary"
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuAew-XnaoiIRHu5sU1y_9zd9TYWFXXi2wQrnMlbzEtW0x6irhdo1uuyddc6ltGoatDwb1mxGs3xw06Pc2czUJUet0_uFj1jNAM4VBoaUfVDtvMjdInsspuhvFfdeiOP0szCpDyE4FjYuaPdcKDCHKv2_1hdx7kKJepbH2l-dHrRuwasMnVXonibp6obvTBzzoOf31rBmtm-AoN76GVwYgfaQpWR0psLQgpGN6S0G9pkaTLBOnZb-wD5A_aWc2OFbfS6XByQ-uOeFGM"
+                  />
+                  <div>
+                    <h4 class="font-bold text-slate-900 dark:text-white">
+                      Lê Quốc C
+                    </h4>
+                    <p class="text-sm text-slate-500 dark:text-slate-400">
+                      Sáng lập Chuỗi Đặc sản Miền Trung
+                    </p>
+                  </div>
+                </div>
+                <p class="text-slate-600 dark:text-slate-300 italic">
+                  "Hạ tầng giao thông thuận lợi và lượng khách du lịch ổn định
+                  là yếu tố then chốt giúp chuỗi cửa hàng của tôi phát triển bền
+                  vững."
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- CTA Section -->
+      <section class="py-16 px-4">
+        <div class="container mx-auto">
+          <div
+            class="relative overflow-hidden rounded-3xl bg-primary px-6 py-16 sm:px-16 md:pt-24 lg:flex lg:gap-x-20 lg:px-24 lg:pt-0"
+          >
+            <!-- Decor Pattern -->
+            <div
+              class="absolute top-0 left-0 w-full h-full opacity-10 pointer-events-none"
+            >
+              <svg
+                height="100%"
+                width="100%"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <defs>
+                  <pattern
+                    height="40"
+                    id="grid"
+                    patternunits="userSpaceOnUse"
+                    width="40"
+                  >
+                    <path
+                      d="M 40 0 L 0 0 0 40"
+                      fill="none"
+                      stroke="white"
+                      stroke-width="1"
+                    ></path>
+                  </pattern>
+                </defs>
+                <rect fill="url(#grid)" height="100%" width="100%"></rect>
+              </svg>
+            </div>
+            <div
+              class="mx-auto max-w-md text-center lg:mx-0 lg:flex-auto lg:py-32 lg:text-left relative z-10"
+            >
+              <h2
+                class="text-3xl font-bold tracking-tight text-white sm:text-4xl"
+              >
+                Đồng hành cùng phát triển<br />Tại Ngũ Hành Sơn
+              </h2>
+              <p class="mt-6 text-lg leading-8 text-emerald-100">
+                Đăng ký doanh nghiệp của bạn vào danh bạ địa phương hoặc tìm
+                kiếm đối tác chiến lược ngay hôm nay.
+              </p>
+              <div
+                class="mt-10 flex items-center justify-center gap-x-6 lg:justify-start"
+              >
+                <a
+                  class="rounded-md bg-white px-5 py-3 text-sm font-semibold text-primary shadow-sm hover:bg-emerald-50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white transition-colors"
+                  href="#"
+                  >Đăng ký doanh nghiệp</a
+                >
+                <a
+                  class="text-sm font-semibold leading-6 text-white flex items-center gap-1 hover:text-emerald-100 transition-colors"
+                  href="#"
+                  >Liên hệ BQL
+                  <span
+                    aria-hidden="true"
+                    class="material-symbols-outlined text-sm"
+                    >arrow_forward</span
+                  ></a
+                >
+              </div>
+            </div>
+            <div class="relative mt-16 h-80 lg:mt-8">
+              <img
+                alt="Hình ảnh văn phòng làm việc hiện đại"
+                class="absolute left-0 top-0 w-[57rem] max-w-none rounded-md bg-white/5 ring-1 ring-white/10 object-cover"
+                height="1080"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuDz7VH0rg0VQeJV80Raabmg4IA0iHqlhRCXEzsu6UFz93h-yrnETs5zfEJQfCSWUj1SE6OhMdpMtmHPqR8fVhHJ52EOhO40qwwO86b3pkTa0cmvqoS4ZXY0EAqoL3lW6sJjl0-CxgsgaJm_XhCnmDAKqG86WzhpdxFj7L7tMFP6pHH7WPNwZrJVoc8jjMVOugu6Qpv6MeInheFLw3QGz6h-usDOfwcisAns3yO5wZAeljVK-HqDG6EE1ruchIxudn-jQAg6gbqy0D4"
+                width="1824"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <!-- Footer -->
+    <footer class="bg-slate-900 text-slate-300 py-12 border-t border-slate-800">
+      <div class="container mx-auto px-4 lg:px-8">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-8">
+          <div>
+            <h5
+              class="text-white font-bold text-lg mb-4 flex items-center gap-2"
+            >
+              <span class="material-symbols-outlined text-primary"
+                >account_balance</span
+              >
+              UBND P. Ngũ Hành Sơn
+            </h5>
+            <p class="text-sm text-slate-400 mb-4">
+              Cổng thông tin điện tử chính thức về kinh tế, du lịch và văn hóa
+              của Phường Ngũ Hành Sơn.
+            </p>
+            <div class="flex gap-4">
+              <a
+                class="text-slate-400 hover:text-white transition-colors"
+                href="#"
+                ><span class="material-symbols-outlined">public</span></a
+              >
+              <a
+                class="text-slate-400 hover:text-white transition-colors"
+                href="#"
+                ><span class="material-symbols-outlined">mail</span></a
+              >
+              <a
+                class="text-slate-400 hover:text-white transition-colors"
+                href="#"
+                ><span class="material-symbols-outlined">call</span></a
+              >
+            </div>
+          </div>
+          <div>
+            <h6 class="text-white font-bold mb-4">Liên kết nhanh</h6>
+            <ul class="space-y-2 text-sm">
+              <li>
+                <a class="hover:text-primary transition-colors" href="#"
+                  >Giới thiệu chung</a
+                >
+              </li>
+              <li>
+                <a class="hover:text-primary transition-colors" href="#"
+                  >Cơ hội đầu tư</a
+                >
+              </li>
+              <li>
+                <a class="hover:text-primary transition-colors" href="#"
+                  >Sản phẩm địa phương</a
+                >
+              </li>
+              <li>
+                <a class="hover:text-primary transition-colors" href="#"
+                  >Tin tức sự kiện</a
+                >
+              </li>
+            </ul>
+          </div>
+          <div>
+            <h6 class="text-white font-bold mb-4">Dịch vụ công</h6>
+            <ul class="space-y-2 text-sm">
+              <li>
+                <a class="hover:text-primary transition-colors" href="#"
+                  >Đăng ký kinh doanh</a
+                >
+              </li>
+              <li>
+                <a class="hover:text-primary transition-colors" href="#"
+                  >Thủ tục hành chính</a
+                >
+              </li>
+              <li>
+                <a class="hover:text-primary transition-colors" href="#"
+                  >Quy hoạch đô thị</a
+                >
+              </li>
+              <li>
+                <a class="hover:text-primary transition-colors" href="#"
+                  >Phản ánh kiến nghị</a
+                >
+              </li>
+            </ul>
+          </div>
+          <div>
+            <h6 class="text-white font-bold mb-4">Liên hệ</h6>
+            <ul class="space-y-3 text-sm">
+              <li class="flex items-start gap-2">
+                <span
+                  class="material-symbols-outlined text-primary text-base mt-0.5"
+                  >location_on</span
+                >
+                <span>48 Minh Mạng, Khuê Mỹ, Ngũ Hành Sơn, Đà Nẵng</span>
+              </li>
+              <li class="flex items-center gap-2">
+                <span class="material-symbols-outlined text-primary text-base"
+                  >phone</span
+                >
+                <span>(0236) 3847 348</span>
+              </li>
+              <li class="flex items-center gap-2">
+                <span class="material-symbols-outlined text-primary text-base"
+                  >email</span
+                >
+                <span>ubnd.nguhanhson@danang.gov.vn</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div
+          class="border-t border-slate-800 pt-8 text-center text-sm text-slate-500"
+        >
+          <p>© 2024 UBND Phường Ngũ Hành Sơn. Tất cả các quyền được bảo lưu.</p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
